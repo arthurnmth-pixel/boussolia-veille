@@ -1,13 +1,541 @@
 {
- "generated": "2026-11-29T14:29:13.261457+00:00",
+ "generated": "2026-11-30T17:19:24.051143+00:00",
  "items": [
   {
-   "axe": "Digital & IA",
-   "title": "Des chèques sport aux cyberattaques, la deuxième vie d’entrepreneur de Rodolphe Lechat, le fondateur d’Hexeko",
-   "source": "L'Echo",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTnlxYThUX3FQZGljOVk2NXZkeHFnc0x0YkRvX1RXVmRlZmFBSWxoTFVGalJYdUpiMkM0NTBkc1MzNnExbUN2NmZITFA1QU5GSkhPbXVMYWsyLWtZcHk2ZUN6UmU0UnJ1TzVNUWtrMVVscXY2aE5Mc2ZxNFhBcGQ1eWdOOFVmZTZxRU5yNEo3LXAwSVF5VXZQdUpkVGpIdDY2VHF4R3BuRGtrODlFMWtSQWc0UUVuc2h1elVXLXIxTmIzdFVfRjRKVVpWUV9MeWtyS0x0NDNtWUhLdzMyMGE2LXhzRzZoLUFUd2kyVGpSQ3BWQ1NabWZobGVjYw?oc=5",
+   "axe": "Marché & économie",
+   "title": "Accident d’un fourgon qui fait plusieurs tonneaux sur l’autoroute A75 : ni le véhicule ni le conducteur n’étaient vraiment en règle",
+   "source": "Centre Presse Aveyron",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdVY0QVRPcG0wNVdCSkV2SGdneWFBbkYxWDhNYXRncV9fVjV5cVRIT1c4Wm9uV3UzX014ZjFmbk85UnFZME4zb1ZoOHBxUVdybUdTV1pXaVlackJiOUJHOWROenNLUzdQdElndUJ3R0NaTUlNTDVHem1XODU3RVFCNWJkaFkzVzY5T0IwUUcwa0dONDUzQ3VDR1pZNzI5RkFOOWFJaTRZd2hIaGFXU09XWjdnOW1GOE5NbDRUTnZTRFBDel9YR1NSMzlRcWpmUVdzREhPbk1YYWVSaGxuQWw3b2ZMaGlRYVBLQ19iQUkyNHFpN0VFMG9scXI5ZkRNdlpRS0Zib0hrNHhuMEFJUHQtRHotUQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Axa défend bec et ongles ses positions en Italie",
+   "source": "L'Agefi",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZi1zck5qSjZnV3lKTGlOc3pSRW5hMGlVaTktWDZPNURJVGNCd19QTnZGaFNBX1hRS0ZLcWpLdHBlczc1LVhFNmNJd251S1YzV0hKSGdRbnNmdEtlVHFjWkV5T0RqREtBNDN5ZHladGRhM0UwdnBzTkxSb1JhZHZGcGhSbndKTFJRMVNSYVlXQ09mZFlJTWc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Assurance auto : attention à cette forte hausse des tarifs pour 2027 !",
+   "source": "L'Auto-Journal",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1RPa3F1TjFhUzdSRWdUc3JBUGEtaENlUFpteEVVN2RNX01WUVUzT3VjVTlvOThER1NOb2xOWElRYXI2T3Z0TkZTc0JBVFhiZUcxNjBkNW5adWhTN3hicHVuWi1reE9nVkZ5YnIwRGxkakp0eThoRVRpbzBYTjdjM0lOcmVJMVZMQVVWYXpqY3RyRWQwbm9mQXh4NEJwRm1rRE54d1dPZDNFa2VJTl9N?oc=5",
    "prio": "À lire"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Réparation automobile : les airbags issus du réemploi ou de la réutilisation désormais interdits",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNcm8ycnBIMWtsR1hiOHJ2WG8wWGpxbGtfOTBxM3hUdko5RVJuTTEyQlpiTHprRzJGbjlLZl9JN0dWczd0dFZUZU9oeUNlSXVNWVVoSWJBZ2xwU0RwYzAwNzdwT1ZGSEI3UGp6Q1ZfTDc5bGhxeGFMN3JBcjRwTGhjNC1NcFlveDg2d0tGNDdDV1F6WXFpM3FtRXdsUmlRY2k5b0tKWGhSaDM2Y01SWWtZZWVmRWVRa1owbHhEMjR6R2lzTzN0WjBNN2VhMURoMU5WTlk5U2Q1clRoeDh5UmlOS3FDSS0yS3hlWHEzRWEzM1BUSVQtM3BmbWNtM2l3am1LczBfb2Y5X0lUcm14VWsyZF8teE4wYmNxdHV3VGlYaU1wRVlkaExr?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Livret A, assurance-vie, Bourse : les rendez-vous qui vont compter pour votre épargne en décembre",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZlRHNEllejFxU3NfQjJRVDFDVmtOd0pRZzk3UEhSbFhXSE9taDVsQ3hfMjd2aWNqY0hTbUlhRHptUVRkaktLVDNzWUFZMnIxNTA5VjNtRFBWbnBhSTZDZFQ0T0hkdVhWOHpCMkUtdVNORGt2djJyN081aHFjeEcta3ctZ0JaWE01WjlVM1hYXzhZSXd5c1dyNEtvY3JfZXdzbmxNQjBRSTR2aUtwUlV2cXZUX3hVZUp3YWdfc0pQTjVSY1ZYM1F4SWZsU0dDWkJJSG9jeHlHa3NiRGtudDlYdE1ra1BDSktHaGVnRFBUdFpsSVU?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Expertise automobile : une réforme du diplôme pour renforcer la qualification des futurs experts",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNRVJORndvdFpTNmZkZk9LTmRUelB6bVp6QjI5ZTNWM21USDBQTTZ0djBoR3hOLTF1VHJTc1E2RW84YXp4Ym8yYm1BczRIVzY2WFVFTE9SdHpvZUkxOV9aLUlSQW1XeDNybkdpQmwzXzFoRTNyeXl3eGFuS3g2ZUJIT1g1anZWbzhSOHFYMnJlOTRXV0xKNWFMS0tQOUFxUlBtMHh5Qm5RaG9mV0dCMjV0Q2E2eG5iUk1DRW5KT0JmeDhtWE9pLWtyMTBUR29DSkJSeFQ0dHFGX0lTRWdWeHlmTlhRQzBCenZGcXpHa2lEeHNyWWJuWGVKbk5ob2xEemJVY2NBRVFHNE8yM3FBVVl5M212SHBfX3ZpbnAyMXpLQXdoLUl0SnlN?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Rencontres Mutuelles : une édition 2026 au cœur de l’actualité",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeUNiVUJPWHhXWTZEZVRpcWF1Wl9jX0pCXzBSaUNUZnhZQjJNSEtXbE9xcDV0SjJQbGwtdHJHZ2lYNHhsbklIcWh5anVlbHpXU1dIQ1RZeGc5Y05xckFxVnJUWk8xUkNfX3VJbmdHZ0dfT1R2OUZlc2daYnQxbTFxVDloZjJKRlFWYUhOUFdWeV9JaXVCVDJGNGx2ckZIa3FaemR3dVgydzZacDZUOHVmVktobFhTcWo4OGJWdDZPaGVmQmlKUGp2dWJRSHlMMmsxQWVfLXpWNHREVk9MaUVBT0NyUEdJTlhHeEdIa0dWWlRSMnZGYkQ4WXNNUXVHdGFENC1YV1JvY1lyLWRHTU44Qg?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Assurance automobile : la capitalisation des intérêts dus au double du taux légal précisée",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWk5wcHRQbzdtY25vbG5LWHl3Mk1MMk9GZjlVN2VfOVFpR2QtSzUybi13V3JoNWRLLTlEb0FsLVQ2ZW9laXJCTlNkR1J3eERNbUVGcEpSdm43QXJKRXZ3T1JQVHIwSllTS2xoSXNtdTM3Y0MtRV9lY3BjamZsZ3VucTRLR2M1enFrTVZBbTAxR29nWV81bThqN1pDRnNWV3c2OXZvZVRTNmJLTW5KU1hCS0liUTlzNEtZMkJEV0szNk1ab1Z5R1NERGJYYXhUc0k1bHZISGV4NHFXVTVJNUVMYjVWUTlPZUptRjdxcWtpcFBhT3BKUjJCZDlaaXAzbmd1OTFtcVdJOUtEbHJFQVpBTm5kdFNUaVFpSmVMUDFDRQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "L'ACPR teste la résistance de l'assurance vie face à des chocs climatiques de court terme",
+   "source": "AEF info",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCOUxxa2ZHcHVRRXVYdVE2TG1YTUlVRko4Q1o5SjM3LUZITnR4QzctNXhYa3NsbWU0UnhXNm1sazlQR2FPZlVPMGFHaGt1QQ?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Assurance automobile : la hausse du coût des réparations se poursuit au troisième trimestre 2026",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONVRxUGRjWDV3OUdaNmRTNWZOOVhYblluRUtyWmE2QzdpLW1NSnJaYUhKMk9LZzBoS0p2ZFFfb1lfendOWmx2cWpqWWhxaF9YM0RON0ZvZEpmMFFJWE5aSzFFWkFqUm5xYUZoWWdQb2NfMV9lYXJLWXktNk5LVzROQ0hQVjByQS1NcWlZc1A0b2xocVVlYmdHaU9WellEMV9MOFVZQ3dRM1YwQ0tYRTRyMy02SGlfcDFGVjBqVGRCcTFKNTZWZm1zR25Wc0ZLeDE4dHlDYkdEd1RHbmpNaXI4enFHWDhOeFg0eXNVZ3hfVV95QnNwSlJDWTVVb1B6ZzdKeTVwZndreXNzRmpIUEJuSkFJeFVQeWJFaG1Cd29lVzZ0Y2hZYnNV?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Plusieurs politiques réduiront les cotisations au Fonds d'assurance contre les accidents du travail et les maladies professionnelles à compter du 1er février 2027.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNanNEb05TMHQtamdsdk0wZGgwQ1oyRE4yWVRaU1lQdWY5Z3FEbHJ2UDA3WkVnNTNES0NjeUhNMEVvdmhEbXBNZFRCNHhMbHFfRjAySTB0UU5tQTJIaHJUMWJKTTZxdXFpcXV0Qk5randTN1AwWGx3ajhoUkRUamdHMHBBMUp6NEJzWkREelA5UF9RQk1LaFNPMGRhWXVzUzc1UTF1cWtCSUVWcjFCMjd1dTI5VmxkZW5VcVY5a1B6VQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Alliance Assurances : résultats au troisième trimestre 2026",
+   "source": "Atlas Magazine",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2w2S0hiOEZkem5JOE1tdC1hSFFQR3RrVTJ1czRMSkV2WTBZWm1EdXVSRXNLc0cxVGJWa2tlYzIteHpHMERBTUU1cUFJa0hYTUFwaU5XM0lwajR6MnlxMXpTTVNUMVVlSkdzV2NyUjc1Yk8zRjdWdWo1dnA4S3ZzVEs1eHJua0lqM2tIRGZLcmlQbWhnMXpmREZnQQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Téléphone cassé déclaré volé à l'assurance : l'opérateur peut vérifier, la fausse plainte expose à 7 500 € d'amende",
+   "source": "JeChange",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajRDcVdJQ1NOaHl3WUJsRFJ3djJ4V2o2WHBBY1FpVzFmRmlxdXdyekFBWHVDUzNsSVVoRHFjd0U4bTAxY3pDdGZURmg5a25Ed1hDbHZmRUp5LVhPY19fWXJrRDZ3RkRfZEpscUtTTTJCaUNjTXhwVHhxMGsyNTluNjVZUVB6bVQ5T19lM3JBTVN6emxZZ3VTLXVfSnJZSDl1WkJYdDNYd0g?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Le courtier grossiste Entoria a été victime d’une fuite de données, après plusieurs autres cyberattaques dans l’assurance",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZUxHckgwUjdYV3FfRE9EbmxJVWx4TENJRjJ3NVNvekFQckMwU2x1NGZjWHQzSTFxTVBaOWxTRGV5bDY4U2F4MUZtZ3ZRUDVIcFJZXzNSMFR0QnNOOENwdmNVaFp1MDhneWZJY3B1Y2dwZG5tbFU5MXQ4YjFlZC1lbkpXZnpOWGtNdWduTE9UckEtelgxcG9tMDJPQTI2SWdMejZGakhHeE5UanFzVE5KZThPWDVfREswTzNhRlQ2UTJIV0U4MnoxYU5BVXctZlF0N3hBN2pMTkhVY3RtMGtkVl92QW92SEV5Y2ZTeVFDV2VYM25XTk5ma1hGcGtzLVVBLTZ4eTRiMnZ2SU1iX003VTRTdFJCY1JxM2pOM3NvR0I1VThiT0ZCOUdR?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Les tarifs des assurances habitation et auto vont augmenter d'une vingtaine d'euros en 2027",
+   "source": "Orange Actualités",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNWM0WThEX2JQVlBjX2d3Qzd6YVFKVENTVGFtQ19XNHNYZVVWR0VTR1E3ZEVnT2llalFuTHlPSGJLOWZwa2R4Y2xjVEt6VUFHTTFtcW5nR1lMYVo0VE9JZ1dBRURpNVFwaDRwTWFvT3QyZWFVSkNLMnprMTFDdDh2R3RUZ01OZTRDUk9jZ0FCTDVVZk1aR2JqcTl2SUlBQjZrd1NsWDc1cUlVWlZVdFVHNU4xTUdXRGlYdUtvdWd1QjZhbjFSNmxGeE8zcG5aeTgtTlhzSGdYaXFORHIzOEY5Z1k3elBUcWNySnZ1Q1JyLVZLTEFHSEE?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Cyber Monday 2026 : dernières heures pour acheter vos équipements pro à prix ultra bas",
+   "source": "Le Parisien",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUGdjRFIxaXhtNC01YlNvazFSXzNFbUZqVEZOZjRhenRfbHYwY0dLUTdXRFpzLVBldXNEcmVGaS1RMDJ0bHFFdTZlM0FWS2hnWVlVR3dXTms3cTZhcC1vdUJfd2R6WWI4S3hhWTYtYXpRMUlqTTVIRGUwOGtKWW8zM0F3QU1RTWJHTE9RMnFGd2RUbmVuTjZOZUtjcmxqSFpjcFMwdkhnd2VnTUVoUVpVRFBvN1ZfM2puN2pFWXA3MEd6YldCazZQWWhXM2xrQUlvbW9xNks0ZU5wdEdHRGJSNGllbUlPaS1xWjFOcXFWRjByMjR0SEdBa2E5QXFrSjZzcDl0SV9ZSnBNQlFIbzFVNlYyS0dscXNaank3WEZJRVVkUQ?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "La France sous la pression des marchés : le calme avant la tempête ?",
+   "source": "Boursorama",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZU9vNnZOQTh4Y1NOdS1scGo3Qm9zUkRXbUZhcWxSdDVmby1vR19jQ1duNmlyQ0lDQkM4dlpZZ0wwMklBYzdjTnNUUDlQUDB2THYzb2lOcjVPb2d1SWNoU0ZhbUp3T0RDOVA3cDN1ckV0cVR0NmJoZHpNM2ZHZ3ZQU3Y5QXRrUExYeVAxNFZid2VwWTdNZXVwSUhxUXNUMEFIdXg0NWVmclhQMV95eWJRcFR2M1REU0E1RHR3X3ZGM2Q3TUgxeXBQOFV5N2RQMHQ0eVRRV3BTNjZ5UdIB3wFBVV95cUxPV3hjNWktVmsyc0ZHUlJ2SGNHeHV2Tld2MWJEXzZVeHdtU29pZEgwRnZlaktZTDhMdFBkcEdmOE42YWRoc25uM0dnTXVrbVJjcEQzcWlVVEhlLU9OYmdWYXdQZTNOXzdya19WclZKRjRNVTJ1VTFYdHJFZ3VHSnNaVjRUNFoyS2lrOW8xaGxfaWsyNG9waHQtWGo5MzRBSTZjT1VyaElJbGQ1d3RaNmdJLVo0V2JQRHZhQmRWRnVCNzRxbGRJOTBfVzdQUnR1ak95SndxbDBmTTFnNEhWbEhV?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Jean-Pierre Petit : \"Non, on n'est pas dans un marché boursier baissier\"",
+   "source": "Boursorama",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZHRMMS11WTVhZ1pfMjZRa0VqamFYb2QwN2pIWEdVVXdpTllHMmxFS2lRMmMtY1lhVk52bGR6YW45QlpJOUU0TG0xMmJXSFBnTERRQ0pfWTZpdHRkYXo2Q2hOZ2hSSDIzQ29jSnlvTFNHS2Nmd01reFUzbUxESHFDekJBamR4blJEbWNEZ3Vib1JKTHRNUmVwemxsZ2d0VUtWOFhQZjJpNU1YREVvb1dBdFFicTVtdlBJUWtMSVkwSnRnczJqMjA4Y2d4d0c2QUZkc09WVHpiSjlEazdzalHSAeMBQVVfeXFMTkh5eG01OS1MNlBzamxEWkRybnJraDQzN0lWeUh5bUZTY1A2ZDJVbzhOWTJfdU5rYW9wTFBMclpvTk56QUEwZlc1QUZ1SGNXTGJUcVNaOFVPWEk4X0Y2YUJoRnZqWE5IeEQzSWlmUVlFd2xLbXk3NnhMZVZKZVdGU2I4OEZ5NUVZQXJpV3JpcC1ya254RXEtaTV1UE5SSVctM2tpT08tanFxSkQ0MGJfSlpueFJQcDlrRW5hZmt5YkYxXzV2TjR1cGliNno0d1ZYaHhodjB0UE80Q3VBRDFjVk5EQ3c?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Axa France : Mouvements au sein de plusieurs directions",
+   "source": "News Assurances Pro",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTdXTmVwS3hOMzBWZzJ5RkpudVJTWGZWYU41aEJPUGJsbGxSYmZmSG5NV3R6U0toUGJ6d216MXpYOU9VZy1MWUNOTlRUdzBXZkd4bXE1V2pkSVgxLWhHN1ZpdkpsMzEwZEF2R04xTktDWWFqMTlmQ0FtcndBaXEzcy16dnRlUDh6LTY4TXpLUmZ1UXJKUlhjRGFNNlZERGtS?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Succès de l’assurance-vie luxembourgeoise auprès des épargnants : ce qu’on vous cache…",
+   "source": "Boursorama",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQakJkYjFJNXBlZFFrWkdjcTF0ektKa1oyQi1DOUxDTDZReG52bHk0YXdSd1AzY0FWSzcxS3lJemtwd3lXNjNPWEFlNFB6UzNpaXl1LWplSW8yVWN1QWI0X3huVmJJUjhqMXhXeDJtbXo5T253b3dyS3pocDJuN0s3MWM1LWdlSWFPa1BXM3dtclM4eE9HODFYX0psMTV6RzZ2b0hZQ1hZQWpBV21wVVROSXNLQko2SkZQS2JUTnpRVU5XNWlCeFQzSGM4MFR3TXRQUWt0X0QzczNzNFMzOW10WDY3X1hRczBxd0tzZkNuaFBWMzTSAfgBQVVfeXFMUHVKQklveXRDUnpELXlaNmcyMThPbVpIUkc3TlNGSElyUmdOVjJuMk5VTlU3LW1yejFBR2NlUmlWNG1YV0RDNGlHT2NBRE4zQXpYSkJhcXJMVFJ6SnFnM3JocEJNWTNXUGZFc2szczJubjE0d2liU3NaLUs5ajQ1Y0F6eF9FLUV1MmNiN2lNaEYwMFgtWTVhZHBfek40ZzgxUWpaRDI4XzhRcWpIWngzM3l2QkJJdkRHNGVHR1Z5LXZvXzFfWVR1X25HV2pvM2JJbm1iV292Y24wRWFMYks1MkdNS3VxWklSYjFwMnJnQU13Q1N2aXY1WEc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Plus de 200 travailleurs ont été informés des politiques d'assurance et d'emploi.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOF9IZDR2VEUxWExULU82ZEJab1dQQWVtMVdCZDdfQTNpeEZxZ0NuQkNHdS1vdmw4Z1NUR3JDdF9uNkRXbThIc21Xbjc4ZS16cWtYNXhtQTBONVl0MFViRVpKYUptZU5ZeTd1SGh2dWV2dkhZaU5wenZ2ZmwtaUp2RHZYNWZPQnZQRlNDR2Zn?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Habitation, auto... Les prix des assurances devraient encore augmenter en 2027, voici de combien",
+   "source": "RMC",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWl91QllEYzRid0JfTDlIZzhoTlJsZGdNRTZLWXljRDRGTkF0TkZ6SGhlTDJTYXQtVjdQSUpYQlpPeUY5UVRiR1l5UG1vQ3Q4M2VSemdJSDktZWtHT05aS3BHQ2NzTThHZWFYdGFnb29JQi1SLTdtZmYtdjdMRXNXM2hJSk5UdVpsTUk1a205cU9FRTExU3UzbzJ0akZWNnZ3OFRwT0ZuNFA4UEp2bEdtV2tuYllPanZJcHVDbjV2VVdBXzM4US1ZUXpfRHhZZHAwX1VnUGpyaVNxRUJ4WWFrTE1EbkYtOTFsR1N5UkVpZ3ctZw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Résumé de la mise en œuvre de la résolution du Conseil populaire provincial relative au soutien des cotisations d'assurance maladie.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTljaV95U3gxWHdPTW9DWnFFdWw3VjZHVmVQMzJYNkNmUVY1WnIxeldGTk55c1pHd2V5cHNJLXFQblc5N2ZmNzN3V240Sm9Gdm5zd1E2dGdSeG5KSXBpZFo3cFRGeDZRdjRzaG9jXzBpR1JvY0tPU2gyX1ZCYTVuOUJ5QTBGMGJ5VGtxeE9VZm9GSmJqZlJFNkttZ3o?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Assurance auto SMABTP : les plus qui font la différence !",
+   "source": "Batiweb",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3g5NnZEMElMR2FuNnBXV3BJVkN6Mmg0N1JUVzF1bV9HNGtwUzlKRUs2SHExcFoxVEIwU2REc1JKWVlPSEJPLW1MaDZ2bGFTRl9RMVRVY3lYRVRaV0RrVklkSUwyMGxLRTczQW85MDBwRy1iQ2hRZjc0QVdaZHRXUWVmYVRmcGxraEdRRDh5a05meUxDZk1NeG5aNDFMNC1xTXY3eg?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Règlement complet sur l'assurance qualité et l'accréditation de l'enseignement professionnel.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVdQOEowSk1YWjdYV0RjbXVTVG16S1ROWmZPLXpsYWl1UlhIdTN6M3YwVjRqa2VxR3ZDYzFBaTNpdWl0R1pVUkdQNWNaNDhMN19DLVZIMDZZWVZ4cDNYU2l5S01zcm1FT2UxcF9ORkY3OGp0VFR3VTJSY3BNaGpvWjB4Q05MSmFodnE3eTk0X3JnLTNFV3Q2ZGtDOFdvMzJwU0trbXlENA?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Après Axa, Generali chiffre à son tour les bénéfices financiers attendus de l’intelligence artificielle",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdEoxVGhtU0FiUS1UcW9Nd05IV3A2VkI5alBXanhmX2RESGUyLXZQa3hXN2R4a1JjWkJoZHY2ZWlrTjdRTmdDRWVSOU1OUXBjakdQR3VMMDNZbXlxUl91d1dnSEdCbzBTSmo2OHJfa3FFQ3AtVnpyNnVnb3UzR3FvNFR2T2pEN1NTem1tR1FLSTExQ25abjJET2VRN3J2elRQT1ZuQzdVOFdEVm9TSEpGUFJRREZxOWRyd0Y5WW5lZzBmMk9GSjc5V0pJY05IZWNqNnRMNkVYZUptY05lS2lqVHphS0U0Z0tWSTZiRzFrbllqbWtucGtsVDNBekt5bVlCYjVubHRMZ3U5WE5TTE0wcDJiVVBRUQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Novartis dévoile des résultats cliniques mitigés pour le Rhapsido",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdElvOVd2Q1N1QlIzNU9QeW1SeUk2SVVkTkJXRmlkQ190UGNhWlU5WjFCVkFua2x3aWVVV3hSanlwblRsTjBiLS1Cdm9ENXdvN2ZERnZGQzdMcVV2M19oR19tVzNjNFNicktmbHhmRW1YdGFIMEtRcHNLVEZlWEFQRzVhSlhFTUt0a0lrVTlFN1JIN3lPNHlGY0FtdEpPUDVWQUxlN291dFdsZlNYbUoyanI0Q0RxUnlaYmFBUTEwUERXMEhSYkRGeC1n?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Wall Street : 100 milliards de dollars de ventes menacent les marchés",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0t5TmtTN2tSXzFneVItRGp2dWM3dWl2eU05cGdVWnhka2VZYml0SmVjc0FKWWJTTDdVc1hPcEJUeUk3elEzVlVEWmwyNlFCNl9ndW5OQnIwWEpLMW9qaFNXTHh1bzl3MFczMjYxc1l1S1JMSGM5XzNmQTEzd1NRR1VubHBUYnk1RXJVSTdnc3FPSDI2LWFmTXRncmdmSVFBR0kwZmVhRmRXZDlOdTNjRDdhS0VyTVF6Qkw0ckxHQWlCTllZVy1xTVBWRHBSaGpOTkJ1akpjMkQtdF90aUk2a0hR?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "L’assurance mise sur le digital pour capter sa prochaine vague de croissance",
+   "source": "Vietnam+ (VietnamPlus)",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeTBPT05nYzFCazZ6NVJraEZCd0cyZV9Jd2N3UnVNME5Ed2k0RFRvT2djWC02T1RRSjlibGc3Y0MxNFhPMW8yQUlCVVhTMjdmRlcxbFlJRnRTaUlSRjN4SUlJWDkxazc4azAwNTRkVC1OWGlVR0xjckE4ODBZdUduNUxlY0dFNlNPa3hrc2hsaFpCLUxPSTQtdVE1Qi05V1p2Q1Z4WFJhWlNhTFduU0NzOVpCQng5RTg?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Les primes moyennes continuent d’augmenter",
+   "source": "Portail de l’assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT08tYVdZcUg4VlVMMmFEVm5waEt0eE4tcEtaTHN6cVo2MW1fWkFuV18ta0wwSTJUUWNiQmtfWHBreXFjVTljZkN4QkJGME1xb0dfNGFOVHJTZ0dvakRNUXBiOXJoZ05WVHh1Ukl3QnJ5LXYzUWcyd3BVZnJQdzF0OUlPX0x1Zw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Le ministère de la Santé et la Sécurité sociale vietnamienne s'acquittent conjointement de la tâche de protéger les droits des patients.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVFLSUx6QWNQU2ZxLUFHOTdOWVF4ZGhJMDBkcTFGX0FwUkYxSG1NZ1Q0QjIwZGdEc29lRFJib1UwTkNjTVRUVzMxOHk3S25URkpIUkVyaHRUd3dObTF4RGVTdHFEOHZhU0FFdUlMZ2xCME44NS1HYWUtMU94VU1iLUxiTE5maUZoN00wQWZuR0dPRnA2Q215M1JSY0RDVWFnbG9mX2VlaHUxY2J4Y0tUTmRIZw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Légumes de France : relancer la production et soutenir les trésoreries",
+   "source": "La France Agricole",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdF9zUTlINDZLTjJSc0FqV3FiNWNsZWdPM0c2bWtVNWw5U1FpQ00zNmRVa0dZUEpqTUZfeUw0WlRhV2x3MGhyNjVJZjFFV0k1TGFPT0xEQXprZnhNbXdUY1gtVHliUWhDUmgyR0Uxb2JhYW96aDJKZF9qU0dpdWZiYTh3M0djcHVQQTNzTDFITl9rRDZiMFVhNWJiX3hTTmVYWF84bFM5LXhCWkMxY3luWFhMZ0JvZUtoVlRRTi01U2NPeElEZVc4VGFRQ0t4V2VIWWZV0gHTAUFVX3lxTE10X3NROUg0NktOMlJzQWpXcWI1Y2xlZ08zRzZta1U1bDlTUWlDTTM2ZFVrR1lQSmpNRl95TDRaVGFXbHcwaHI2NUlmMUVXSTVMYU9PTERBemtmeE1td1RjWC1UeWJRaENSaDJHRTFvYmFhb3poMkpkX2pTR2l1ZmJhOHczR2NwdVBBM3NMMUhOX2tENmIwVWE1YmJfeFNOZVhYXzhsUzkteEJaQzFjeW5YWExnQm9lS2hWVFFOLTVTY094SURlVzhUYVFDS3hXZUhZZlU?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Bourses asiatiques : l’intelligence artificielle relance les marchés financiers",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0puUG5lUGtVdDI5bWhobEdCRzhVZ2Z1WF91UUJOUUktZ3dvZ01Bc3R2aE94Ny1ZR3YyVnpzLVAxX3NtdU0ydnlnanREaVhEQmhsUGpFV0NjR2syZ19nOFBwTWN2TWE0M0Nuckg2N0RzRFZ5dnpxSTJTeUVkaUJqU3BLNXkzekhhWkJZRGJNWXM0Yl9vRVhXQmg2TXJrX3RFdW1TaHkyRG54WURIYmd2RktORE9YYXc4dlVJN2hqVWZJNVFGblJKZVVhbHA?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Neige et verglas que couvre réellement votre assurance auto ?",
+   "source": "La Tribune Auto",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGdnb0JGcW95TlFfaVc3QlBFb1BKWEx2RGx1SDZfeVlheUg0dUNRdk1KckM1MlA1d2pGT0NreTFodEJmM1Q1YTVnY3FCYTh6cS01bWVrOVlkaWZwVWR4ak9lSjQ4RVpHdFZacjJUcFlxZkI0alczNjcwNWhXTy00cmd0cGFvRWY1WU9PYjJZZ010TXRfc2xteHAyMmRRd1hiQURhaGQ5Z3NOdmVjcXY0X2EyRWY?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Bourse : ArcelorMittal, Valneva et L’Oréal parmi les valeurs à suivre",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX0ZGbnBPS0FzUXd5QnpZdElOYUQ5QkpQcUZ6Q3BNVy1LVUJVdGhOdTI4ZkROTXNROElEZDZrUm92NjJ5Z094UGVKYzBfMjh2R3lQSWpFT2hRYWZxeU9NZVZKQVEzRGo1YVQzVTJJWHZIUlNXRWdwbnZVb1UzdkRtRmYySzNNNzVGajVBNEpRRldXalJrMGtKRHRIUnlpY2dXbHd3ZTdFY1M3WUhSY2FCTEdyZzV5YmI0TFVLWFBMc0laZW1NdVA2LTcyMUxXSE0?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Apple : Amazon lance des remises renversantes sur les iPhone, iPad et MacBook pour le Cyber Monday 2026",
+   "source": "Le Parisien",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN2dsX3d0ODV6THRGZHFKT2tnTmtnbnBwdlE3ODhGaVo2RE1kdHY3Qk9LT2l1SFZ4cGN0d0VkNlFla0k2dnVHZkNlVVNhdmRTdU1Kc0pWYXI2ZzB5NjVIOFJ2NTFrV21yM2ZfTTJKc19WVFN1aVo1U1dwVVl1a3NSVlIwSnVHaGVRS2c3ZHl3S1dkeWxVY1JHa2FuUldOTXNHeW0wNE11UUc1ZWlOMC1WSGxFZkItTDJYQkI1X2JidXRCZk9RUFJhd3ZOUmYzeTRzUWlkaWRVWWI5blVuN2lWMVFScUc1bV9iQldDdXBNaTBWWEV1UUFOWkdLbnE4aTJFdWQzaVI3STZjLUtvejhycHhEOUlnVEt3R3ZGdGdB?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Le ministère de la Santé explique pourquoi les retraités ne bénéficient que d'une couverture d'assurance maladie à 95 % au lieu de 100 %.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdm96cmZ2VEVJR1ltZlJQdGhITlduZWJDSFBjdnpseExrMk5heHBRQkhjRFU1a0lsSm5NUzBxX1dsSTZKTnd5OG1nQkZUdWx0NGM3MUlSRnFpaVVraUs2ZlFVSDdsZmNMdmlfVVJkeW1wTms1Xzh5MHdjX2NCRE5TYWVyRGYwcTVLZ2ZvZFFfSVJMczBvV0tMVVdpc2FBM1M1RlE?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Grands risques : Xavier Veyry va quitter Axa XL",
+   "source": "News Assurances Pro",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGdMWWZDeFUzTVlaSXVlTWYzYTNzY3JQZGZPa1VtVW1oVHJjRDVJOWdGMWhCWXZSU2dNS01kVVRTeWJKNXVRWGFxU3JzNjZ3MmNHb2pPRGZLNFVnMXk4bWU4LTFjVXJ6Z2JGaGNWZnVNYzFjT1FseHdIZXNMSEFVMmpxUGdJakxtbEFOM1dYTjYyRzJ5SGc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Patrimoine numérique : la MAIF fait le choix de la maîtrise technologique",
+   "source": "Le Monde Informatique",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1hFbE15T1I5VzRodGM5MnBXUjdkV1RuX1loUGhKcHc3bU5BZi1IUEFVUWlRTTI1X1ExajVqR0ZVeEFBaTVROG03TXZLcXVwM2Y3Z0VTbU10eFdnVnZpS2xTYk1GdlYxa0ZuTzBGVWJEcWpvaWx5UkNNQzhNNGtjVFpwdUdYTjZ2UUw0aEctQ05iM1lpSWlncDZ2TXowSGZwbjJvbmRSc3pLclZKNzA3ZEcwdXFPQ1V6?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Marchés européens : le rebond se confirme, l'ombre de Nvidia persiste",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEg5TmtKdWNDR2tsWnRtYUxRa1ZLNjlzdE9xMU5iM2xaaG1oN0pRUUNYeHZsVG5WNWtoclNuai1tMTRpVUZWdnhZWXNqTzRMbHBiNjN2azBZemdiVFBHMUxHeDFFSlVodWRDLTNaX2NtTUhMdXNaMTJyUE1lRmt5WmNVUV85WTFfRE5FVzgyY1Jsald0cDFNUENqcU9mUU5wSTdvVGtBZWVSZkxYMDNZZXVWN1RsOEFxLURVYW1HYw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "On pourrait croire à une vente à perte : la version la moins chère de l’iPhone 17 chute de 250 euros pendant le Cyber Monday",
+   "source": "Le Parisien",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNSHcycHZjajhmS2JieERkRGhtT2Jjc0I1VWtTMF8wc1Y4SU1DUUdyLVl5WkRIWXRMM3A1SkhkTTRyQ3dOUHAxRVczV2VMSlgwOHd4cEVxMjIzYWpGU20yVFJZa25NcVJuTUw4eHZUQjlKOGh0Y2R4V0ZUVjg1b1plLUJnOVY5NFg1WHBScFRuTFh6X1ZMZE5TbTViRkNBTmtpWnItS21BYzhxZ0NjTGdRQk9KSzlFZ3lzMlRkRzU5SDZWaTlLRDJpeC1fQWRBT2JxMlR1emJfa1dyTmJDb3NDVVZFTnU2eG1iX0NvLVRvaVlsNDBuaHg5YjdfWDNwRjBfZndUSDJZOG1RT3ktMzBwVWhjRFFVRnpfQmNqZmxwX1FQSVpRcFI5d3IwZXZyc1g5a2N1YmZJR0dKUGNrNzdHQjBUV3UwakRxTkE?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Cyber Monday Nintendo Switch 2 : Amazon lance une offre renversante ce lundi 30 novembre dès 8 heures",
+   "source": "Le Parisien",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOU2ZDdnVsSWZ6N04wLS1iOUdySWxBbEIwMG1WTjRuenRGejhrODM5YTM5T0FjemY4cjl0MWMwNzVxUFN4WUt3aXVPLVZmbUV1VU53S21ZaDZNU0ZtNmFIRGVrX09HSjBscGYweDlULXpWMWVsaGFxWndzNVo1Wm5nUngwcFBkQ2o2eUdxVDV4QzlrSEJXSURuZE9FOUtsMEl3cFg1ZEZILTMtQWk5cEJXVlVtR1hXYUVCbkROTFdjdUc1dk9FLXF4WWNoem9qaGRTVHZRYkNIc1RBQjBNTVJqQTRpMkRhM2pnZEVfcXRjRHNyZFVTZXlwY0RpZXhUNEJYOTRZRzJKVDJCVmwzc3dXMEwyN2gtVzZKZlZZYlY4SU1yUlBOLUZSek1kRQ?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "La compagnie Allianz France fait évoluer sa direction en confiant de nouvelles responsabilités à son directeur de la stratégie, de l’innovation et des fusac",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPRFFFNTlmOXZ0UkZsb2tVN3dMMlM3UGYwTGpJTExocjQxMWFUMnowUElpSkhzVDhRWloyXzZaUFFxR08xMUk4Vms5MmVXcWl5VnNFYWV2QlFUWng4V0Q5LWQ2ODUtWl9MZ3FKVTQ2bU9Qb045aXcwUWR3T29RNnhCMlg3LVZqTjdxZEdReE9KOTNyeUVWUk5FblpDYTIzV054WF9KWUFQSXpXUDcwUkpjREp6LW1Cb3VCZXVCMjUxSXFSNEkxcEpDc2ozVmtySU1DOFlNX0RCMEZZbkpGQkNzSTNHWnR3Vy1kREpjeS1tYnVLdjhSR2hIdjAyUXpiMVNhWFhEWFprQWxRXy0wQmxpbXpQRC16M3JfWHIyRzQyWC1BMnFBMEFRc1hQa2syVDJqaHRUaG94ZGdiUXZoTHVJQjY2aGh1c1dCczJxOHVOVDk4alB6QjlBZ1hGWQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Le taux de l'assurance-vie : rendement et fonctionnement",
+   "source": "Le Revenu",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0pad19GSVhxM3JuWFFDTlpQVmRvOHd2NkZFYVJoVEdlTEo5Vk9YSGhDUFoxRjZxbW5wOGE4V081dV9QM3g3cXA3WnVHRnRYbXRZclA4X08xN1MtVG8wbFhTZlAxci1tNFhVLVFNY2NMX3pLY3BtM01QdmVIRFVmN0o2Q0pZYTdVYy1LeVZheUlaTldMWmd6WFVNVnY3REZJVWhqWk5rZ0JGcGdhZ3hWdXB1VTJGZw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "L’intelligence artificielle peut-elle vraiment aider les consommateurs à payer moins cher ?",
+   "source": "RiskAssur",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMTkVBaVJIOWVVZHNCYzlaZXV3NzJJVDIzYTFKUE9vYW4xVU1MZDQta3ZxVWVUaHowbzl1VEJKQzNoZFFSRWpJOGZteG8zaGctcDNLbzVXY29nWFJUMnlVLWJtQ3QxTHRDRjFoUjJTT3RUbnExRUE?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Vaccin contre la maladie de Lyme : 73 % d'efficacité sur 9 437 volontaires, l'Europe examine le dossier",
+   "source": "JeChange",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3l0QWNfR0xCTXk0aENPTjNGUXd0d1dCaWhTbUlTNHU2Z2NMcExMZm91dk1SRzJ5Vm5TYXhRSGlLc1N4SXRPYW1TOGkxMFl2SDBHUlM4aUU1MlFvMlZDUExmYTlsSDUwN3ppNXpLNXo4Y0VGUXRXRkJzSTN6MDJCejM4UlNGcTVpNjVJbE1jM0Nad0Z2b09ZTWRHYVFlZlNNRUNaVjJWWFVhdlhJSmxQd0c5enV4a3NZNXVOM2N6bWx5dTFEMFlUcmE1SDdpZTZ5MWc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Fonds en euros de l'assurance-vie : quel poids pour la dette française dans vos placements ?",
+   "source": "Les Echos",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNzd6Sjl6TTZUbjlNVU10cE4yeWc2TElsd3RITldacEdXUkpoa1owUUFiWnlWdDdaQV9wcFpkRW95VVo5NUM4UHNXVzNGRXlpbUo1eEk4MWRXbXVocFphQjgzSHRjYzdoRzYtSVRLTmdxNnUzSzZ1blFWVEZETTlha29TY1k4V2dCTUthY2pfY1g4NFNycXVuTVhMUTk5UXc0aGpJcDd1Rk5zNVlFaWxpTFd6RFBDSnRfdVJmcnRWMTJmQUNyQUJqYXpSU0phQm1MTjJaaXZONA?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Augmentation officielle des indemnités et élargissement des critères d'admissibilité à la retraite anticipée au sein des Forces de sécurité publique du peuple.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDFTcENlV1ZaTk5fTU1BMmNfd2hjTTJHSWczWS1fZjFLLWVaTHJfem1GaC1palVidFVzMi01ZW1oQmxvZGh6TmVRYmFTOE9NMFN4ejc4ZGN4VnF5TFpSNHdWVjNCQkFtQ0FvXzc2ZHBqV0paMVZXT1lFOWtEb194MUphZGdzSXpUM25vOVpVV0ZkTjF2ekctcnR6WWo0UVc5VEtEUTlMamFWMlNKd0paRXJBaWM?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Modifications du droit du travail : Meilleure protection des droits des travailleurs.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMm5yZEZlTHQ3WWRmMHNLNUFSVHZ4Z0JEUDhkdjhGTGJfLXB4cE15LTlXQi1BVngtRUczRDBud0VZcEFSMzN1ZmxPbVJiMnRWdjdJZllRQ0NrYmFuNTNVTnNXcVk2ZUJ6Ui1xbHh0WTRDWG5JMV9ja1ZCclE0YUJGdnFJVVRTdGZoSnY3WWU4ZV9VYVVET2Roeg?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Entoria : les dossiers d’invalidité et près de 10 000 numéros de Sécurité sociale en fuite",
+   "source": "Cyberattaque.org",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGplQ3RSNXFCOWo0TnZQeW5UUzA5ajJjSVExNWM3T2NhcVRDWG85SnRHdUdfMDlBNzdqWVl0SG9VWmJHc3JVVFR0d1Q5YXVKZDd0NW1GdVRkZmtfRzF1MmRzWUxidm1iODJXb2FKVmpQNk8xaWM4bkZJOFYyZW8wbnZ4emZ0MFZydnBkU3Jlendhb1B2ZDN6NVkybngyNnY3dUxXbEk2ZmR4ckRxTW40N1UyNklqT1Nw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "3 cas d'officiers de police partant à la retraite anticipée reçoivent une allocation de 5 mois de salaire par an",
+   "source": "Laodong.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOG1VZkc3RTdTeS1YZENyMTA3ODBzVll6ejVRUmRvRXlGM0RYZVFBazYzWFNuMlFGeUxnbGRiTi1PY0FYNVpqYzZHdm1pUHJRX3kzZ1NpbHBHa0Z3R0lpNUlZOWtWSW5Id3FsRVRzX2l4OUVQcU9YUnVCbXdRV0h0cUZfTkhoNVRkb21qaFZKTjRBZFV4SmVjSVZheE92VF95dGJhUFEzUDNRUmNyYnAyam1lYXFVWXFwLVJXVlcyNWo1VHM?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Augmenter de 50 % l'allocation exceptionnelle versée aux policiers retraités.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkE5akpMWXpwQ0JWVzFmaWRMOVJ6WWpaRGxCZGQ3cjZFU2dxaFQyRmVTWmQ0ZUs0RHVFYWZsdko2ZzRpRzJkSEVWQm55c3RRaUU5QnV3b1dmNnE2dFU5M3hwc0RtYUlDTUlGRkVhS2g2ZFlqUG1BZkFXUmJRMUotOGNMdFc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Lannilis. Mobilité, médiathèque et aménagements au menu du conseil",
+   "source": "Ouest-France",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjRJY2t6aGRKWXpQYWhMWlVTeEotN3g1SGQ3WGowWkdaTGhVRENQZmkzcXJ2QkJNZkNEcWgyU3RQMHh3QWtvdkdjc3REV1pWX2x5bkFPTVBzOGJtbmF5Ql8xUWpmcGhIbWcydWg3aU90VnZqdkQyMU0xRzJ1OFd4bjgzTHhqZ2t2Q0l2T0UtVTk3TnItWWd0Z1M2TjI3clZyMmdkSGlmcjFpa2o0OE1VYU85OXVDVzJtUThkcTZUNTBCbzBBQ1RqLXV0bndoZThMb3F3TUYtRHdFUGZESllrb1lrbmt1MG5J?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Quel assureur est le moins cher pour vous en octobre 2026 : Active Assurances ou Direct Assurance ?",
+   "source": "LeLynx.fr",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXZ4WW1wOUNEOUgzeGdvM3hIOUttQkZYUjRmUmhvZFV5bE5Ubm05LVZTWWw0TzZyakFQM3ZNWFVmV0E3cEkyMUM2YkpIRU1Dcy1CbENud3ZYd1JsTjhTazBzMTYwZkRsUDZXd2NOSzZxY0I2YlZNUDhRUnNPaGlaTTlraGZ6QjQxNmE3UWY1SVE0SFk?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Les périodes de cotisation à l'assurance sociale des fonctionnaires seront prises en compte pour la détermination de leur grade salarial à compter du 1er décembre.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTU5VDR3ZUNudGNkYXR0Tk5VSUs4NkZQYVJ1Z3l3MnBfclBXTjVOSWVQUFlNYzlDNHhiWEtKVUNHZkoyMnI5YWQyRzh5ajZWMVVKT3BYWHlPb19aOHMtNkV0VllXbTl6OUdLcXpQYWpTV3Z4OE5qV3p1ZEI0VjJVUHo3RmZkZl91ak16TVpqSzlBYzE4cG9yMDd6b1BySjRaaFBaSXN0X01tdw?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Nouvelle réglementation relative aux indemnités des policiers qui prennent leur retraite anticipée ou sont mis à la retraite.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckd1am91dWJfc3oydm1ETkZnMklGS0NVWXlDTElhVmJfNXRYQWJNN0g3cXk2ck4tWFV1WEhReHpjVzUwRWMyakUxVnYwU2xyN29RLThCN1FXT2pxalNQenEtdldobGNobVU4eVlpS09FR05tX2JUNEl2WDBWNWxxRWljeGxNZ3g3VERiWnowQ2xTZzFwMURJZGlDSGx1bjcxOW5OQi1XM0ZNNHg2VWc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "L'assurance affichée par le « garçon doté d'intelligence artificielle » lors de sa rencontre avec le président russe Poutine a stupéfié le monde.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUlNRkp2VTBZY3g4dTN6dS1sUFZFeDgwT2RDSk5zRHRpV25LaFlGOHI0RkRXYXY3TzgtemNSMXhNQWw5a3Q4OTVFaHVrRTR3ZkF5RFRjTHJobVA3Z1pwaGE5ZThEQ0xCZ2F0YmZSTUg3d0VaRm01SGZHV1BzSTYwNXQwdzBkLVl5aXMxYklWNEhKZzM4WnFCQXZmTDg1Z29ITnhUMkRUa2V5T2hNZHc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Augmenter les indemnités de départ anticipé à la retraite et de licenciement des policiers.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnFtc2lYVnV4OXVFaVRyM3lGUDd5eXlXdzZkVV9Ra1ljaEVYSEdWWVRvXy02QWE5OVNGeWcySWJGWU8xaTBXT3JlSXJFWmlRc2cwQ0pqUEwzWHlIdmIwc1RNS1R4TmlHWnZiMUNqQWVNbU96VzNFMHdoWFZucHQyVHFEcURlc3lPQWZJd3RqSHRJbk5BUFE?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Nouvelle réglementation sur les prestations pour les policiers prenant une retraite anticipée ou quittant le service.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQVRHelhidjNPbS1aNmtSOHlDVTYtME10bjlLSEpyc3Q2MGlhYTF6LUE4eW1DZjlzWjZVZVNNd1A4ZE9jSl92Z2lZeUZRRXJZZlZjQTRRa2R1MTJBQ2ZVNGNsWTZQeDlZZXJPdkhJbXUwUGtXWFI5YkZMTzNPUmtPdlJBRWFKWHZpN0JkX0ZPVGlTZ2xIbFJ5TFpodWhCWGs?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "La compagnie d'assurance-vie Bao Viet Life Insurance Thai Nguyen verse plus de 400 millions de VND à la famille d'un client décédé.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzlqNzVmbW1FaHl5XzN4aWlZYzVtUFdTUDBabk52U0pMRnltS3FMdDVYV3pFYUE1X1NxWXZGUng5RjRzTldWTjZDdUZ6empvTVpyUHdPY2VTR3lVaE5RWUtKa1NDN2xqS1J1alA5N2c1SVRCUlRJYXFOWEZMT2hTVmFyb1BSMWlqZDVBeXZYWkdNZDVFNUZ2SmpXbWVUWHdrbk5YM0lUT0Z4QVpCSnhCdm5vSkY?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "UGIP assurance emprunteur : qui vous assure vraiment (Prépar-Vie, AXA, Generali), comment déclarer un arrêt de travail, résilier et contester un refus (2026)",
+   "source": "Hassan KOHEN",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLXhxZzN1NnZEVGJKVzVZdXg3OGxWci1iVlVGVWEzY1RlT0pucnRjaDcyN3FGSnVGSEw5OVlVeE1lVUwyOHhXZHFkSVY5Mm85ci15WWxmSDJuYUh2MGpjOENjbnRuVm9ueGlGVjVSZmxtSFA2Rmo5ZXlrT2NseVR3aXYxdW5nZmxWRVl1VWx4bVF1VWZhZmdPVmhnRjFjMy1JbldfOVFSUHBKNS15WTdmb0txSm9qUFZORVNOZHNnZWhSOFNNSV8wNXJxNm40aGZodl9v?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Aspirateur robot : ce modèle passe de 399,99 à 149,99 euros, c’est le bon plan du Cyber Monday à ne pas manquer",
+   "source": "Le Parisien",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPR2pWNmpYRFBfeE42d1Q1UTZFZnJ6WE5FS2NFU2FOTHlhcGhmOEtyQ3AxRHBSeFgtT2x5d1hjY1BnUlJSajlSVmV2RXhWVUhwVGZPV2t5TnlQM3l4ZTB6WDUyYkQtVmFtcW5XM1g1NGtIVTlEckE2Y0JWY0xjcmhMX3hvLWVFLXF2Z1JzUmRBZWJNNm9CeTZPeFVmb2pScHVlUzFtS3hqLUpCSnhlVEE4WmM5U3lJMFBJTTBPN21id1VzamxYVDE3OG9VOGZvWlZTMENwQXV6NjBYWENZNEN4YU9JSFJ0eTNnY2VGeEc3TlJIXzJSTmR2Wnp6ZGNOQ3E3MnlNQmc5V0NILUpLUExHRFhrdkZzUTlmc3F0NVNUcTV4Z3kxLUQ1RXEtR2FPWFluN0tLUA?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Ain Sebaâ Mall : LabelVie investit plus de 200 MDH et crée 600 emplois",
+   "source": "L'Economiste",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1gzVXVjV1ZmbEY0dWxBeC10aE5pUFlHMHNzMzlUQUhWWmNSaENheElzSWQ2NG5oZ1BfYnRfY1k5Y3dGazdBU0Y3WDQ5Nmhsa0Q0LW9hXzVQYXBFSHBMRlZhSTNBLVpReU1icUZIWlF0OEZUNWpnbmV5NG1VYmhRZlVUeG84cS1vWVpHQmxzMFpCTXlhZG16Sl83QXo5XzFmS2V1bGtB?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Digital & IA",
+   "title": "Conforama frappe fort pour le Cyber Monday avec ces 11 offres qui retournent la toile",
+   "source": "Le Parisien",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZXBpUFZVM21vZ0h0RnhrZXRmZHZ2TDdDa05weHA0OHlSSnE1dDJtdXlrY3FvcFNQbkd2d1hqNldkR1RpUHBKS284a1U5dE95WkttNTRpdlQ0bDRBNENfN2tuYnFQVnpRejFadkJ6VlhjR1F5Q28ta2VNLXgtaDc5aC1GY3U5YzRwSW13R2lZaXpMZjBOVWsyRTQzMTVLWGhPeHhTWUk1WDhtX254VDQtYVBDMmtFRHVjYndlVHd1bEpaOXFGaWRhTnk0SDFYWkZFQXY3dFB3bGxNSUxWdnU1aVEyU3BVQXdZclFmZWpfemR2YU5xNXJVZTFwZmFzYWJOYWxlMVZR?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Après les inondations dans le Pas-de-Calais, vient le temps des assurances : le rôle crucial des experts en cas de sinistre",
+   "source": "France 3 Régions",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPUDVMY1NOM2xmUGdCSFVtOXJqV195bFRSTEdaSzNfSDBfWlZoS2pOcGJScy1lR3l6SU9MUXMyRU9yWWxwM3FEU0M4M2JrZ2FwNGlUbmw0eXR6cGtTOENtTThKZjFQQ2ZsRjZDcElBeVJmMGVSc3EtLUl0Vk5Kdm5CUUZUQzNvWno1Vy1UeW5rUjVscWVlWVBGQzVQZW90Y0N1WF9QeGNYWjFlcmRYbmlDTXBiakx6enBfVk11LXRlR29FbDBHWF9DSjRLRk1XbXVZVGJ2dTZnYnZac1hiSGJMLTZrLTdSSGN1aHo5NXRmOFNFd0NsWUdOMnFhaUNsUmR3T1dtMHJNTXd3LUl1ZXhtMEhBZTViaXVlUDNpMW9hcU1hVDFLei0wTFlJcGJxbjQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Assurance auto : en plus de la hausse des tarifs, ces nouvelles taxes qui vont alourdir la facture en 2027",
+   "source": "L'Automobile Magazine",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTVUyd1pqZVhLeWptY3FhcTZ1emxxbFFnUnZIWHJYd3Y1aHA5OFl2Q01XUmJQcTNXQVJfTkpBc2VGNjN3bWF1YkJIMjlpMXNfR2d4UGJqYlpVcnNPNlEtaWNmSXJaZXE5TDJtbnRxYmtpYlU2U1ZPSHM1S2lEQzdFMml0S093akZXZFQxQXFaUlEzXzdWc0t5a0UzVmVQaUtiaVQ0Ni1rY3Vici1QUEk2dXhCNjY4ZHo1UU8yZzJ3S2RFRy1nOVhPZ3hJX2laZnM5WDQwc2NVM3lwelZ5eUJES1A4dFFBU0FZTE0zTHdGWElDYXJkZURpa0E5UE9abTA?oc=5",
+   "prio": "À lire"
+  },
+  {
+   "axe": "Produits & usages",
+   "title": "Complémentaire santé TNS 2026 : bien choisir ses garanties et cotisations",
+   "source": "Infos Nantes",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wUUEyLTBHd1ZsdzBKTTJzeEs3cUpSNUd3ZzJ6TWtFTVJMMkhkNmVpc0ZYVWtVUXRTb1B3QzFPbDE0VWdvNTJmdTI2SEJrdXcyWGd4dnFfamhIb0pDLWM0TXJtaWh6Zw?oc=5",
+   "prio": "À suivre"
   },
   {
    "axe": "Digital & IA",
@@ -18,27 +546,19 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Concurrence",
-   "title": "Attestation villégiature MAIF, Macif, Matmut, MMA, Allianz… : comment l'obtenir pour une location de vacances ou au ski, ce qu'elle couvre et ce que le propriétaire peut exiger (2026)",
-   "source": "Hassan KOHEN",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVTlNY1RzN2V4V285dm5MWVBfUDhXOFlxY3ZPMDdMQnhMbjB5bUpobU5IbFdjR2xtWkE5RTAxVGZ2UkNEQV9UdktqVjZUZWRUSExJTlN0RS1YRFFxODFLY2YzdDk4cUNtMXE0TjdCUTg0NnZ4M1ptQUtRRmp6enUxb3c5R2YyQjBrLW9pY1hUQVozdjZuWFMwQTBNeU5qT3laRE5Fd05rMmE5U29FM1pJeldoOTB1NXpQRDJhYXhQNmFvdnYxN1NJ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Wided Belhouchet. pdg de Cash Assurances : «L’enjeu est de mettre en place une architecture nationale de gestion des catastrophes…",
-   "source": "El Watan",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNEFLbHFpQzlkR2xzY2pvcDFlaFZsekNLYzJWazg5bS1nNWFGX2ItdGdRNkstSFg4UXN3dFlhV3RaOUhLdVB6RnVBZDFfazZzQWZWUTJsYnpZVFJla0x1UFgtTHVwNTJFVmx4RGpNX00xQnFjUXRXeDhoLS11bEY3Z010SXBDMWdnRHhObjFXQXoxS2V3WDVtNUdvaG9oN1Rma2xMT1pOSHlPRnZBMndoVzFpV2g4VXZOM3pxQTBZQ2JRbnU5VENoZDBFekVGRmR6WVFBR2lTR0FoSHFP?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Réglementation",
    "title": "Nouvelle réglementation sur les cotisations sociales obligatoires.",
    "source": "Vietnam.vn",
    "date": "2026-11-29",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0dSam5CRU9kVVZJZWN5SHl2SjFsbU1NaDRZeHI5RkNic19DTVI0dm94SEdVSWJiUnd2VzNoUjdHVUFscDlUelk2SXZWYVJVM3hCTmNRMzNkblpLeXRmQ3F0bm5LYTJsdUd5VTZqQ3kyLVdCanhONlFDRjlVdXJYLQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Concurrence",
+   "title": "Assurance auto MAAF petit rouleur : notre avis avant de demander un devis",
+   "source": "IZF",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hMGxBTHZZd0U0eEpzclB1clpqTzBYX256ZU11NFFlRTQ4S21hUHg1V0htXzlKNzgzLTExaVk0N3BRLTkxbk1oTm0tc2VadWxlVGZ2VUZiZ3RqaTNzbWx0ejQ4Y3JzTDdiY0FicWxVX0lDZ0E?oc=5",
    "prio": "À suivre"
   },
   {
@@ -51,10 +571,26 @@
   },
   {
    "axe": "Réglementation",
-   "title": "Malus au poids : une nouvelle règle arrive en 2027, et certaines voitures hybrides pourraient y perdre",
-   "source": "Auto Plus",
+   "title": "« J’ai dû détruire des parcelles de betteraves, c’est du jamais-vu »",
+   "source": "La France Agricole",
    "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQm1FYjMyYUhsckx5b1BuMlN6MjFCQ19BZy1WLXpFN3hCbEVVX0dhajcwOXZ5eGRXOG5LX2EzYmRUaWEyaDRQT0hLSHNCTFNZaDQ0alVPcmJYd3Z1WUtmTE5zMVlUUjRacDBFYzdZak1TeU9VNlZvazY3WWc2WUFxSENtQzhSYkRURDVwd1pmTzh6cmlhc3l6eWowLXFqZEpkcW1HY2pRQWdEN251dmtDbHZjNHNvMTN6VEYyZjNZR0RjaE1JdmQwYkNwblo4bTQ4UnNJTERjaWJjQkhPSmJj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHVmdzdJdDhhUzB5WXZVUFFoRUwzTy1FTjlTTlM4b2JmaWcyRGdqS19lR1ZZQThodklZOGZBalY0LTZMMjd2YjhReWlGcWdneFk1bVZaQ1p6LWNTWERnVXVuRkR1blFYVWJ4Qm1lVWhTTVY0NGVoZHJRWVU4N1VfbnotWGZrbjlkd2Y3bTdUa2VsdGlyWXRnODdxRnVfWm5VWUowZlRhMk9LekFQSV96QWJZT0VPWERNZUhWR3dWNE5rQdIBwgFBVV95cUxQRHVmdzdJdDhhUzB5WXZVUFFoRUwzTy1FTjlTTlM4b2JmaWcyRGdqS19lR1ZZQThodklZOGZBalY0LTZMMjd2YjhReWlGcWdneFk1bVZaQ1p6LWNTWERnVXVuRkR1blFYVWJ4Qm1lVWhTTVY0NGVoZHJRWVU4N1VfbnotWGZrbjlkd2Y3bTdUa2VsdGlyWXRnODdxRnVfWm5VWUowZlRhMk9LekFQSV96QWJZT0VPWERNZUhWR3dWNE5rQQ?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Réglementation",
+   "title": "Élaborer des politiques visant à couvrir les paiements d'assurance maladie pour les services de médecine familiale, les soins à domicile et la télémédecine.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSE1KSkZqWTBOZUlsYzRvbTVESEZfVExFWmJyU3hHLVl1V1JPN2pjTlVqMDNna3BwdDVtRXQ5bGcwTFViS0hiSlU5QkxiQzV2RGdBaU1pU0N5U3BvbUZnaHZLYnExYVB3MGxCLVN0bFVDODJSVy1tSklNOERNcGJUMDAtQzAzWVVvaDRMV2NBS2huV19YQi11WTdBV1JxRURpMGx0SGlUNlZmRWR0V3NIZGtUUTd4OGtZZDVJanI3a1Zoczg?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "Bourses de fret et détournement de marchandises : « Les courtiers ne doivent pas rester seuls face aux questions de leurs clients »",
+   "source": "L'Argus de l'assurance",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPSUlzNUlYSU1iVFhkSm5rX3hOOHc3WWx5ZkhOWlZHeUJVVWEtQ1dPakwtc0ZOTVVCS09YNFJtXzlBdHYtOUR2OUVUc3hNajkxM0JwYldCMGxvejM5TkRMYjhzMGZVdERSTnpNLXM1V0N0MkppdUJ2ZDdNNzkwSnQwOW9HMFhrOFlyTUhZb1hkR3NoOHo5YmNCdzBaZHJ1YW1qSjJhQmV5R3JrXzJEajV4SG5pQ2ZEcnhqajF4LW42eTdMb3BvUzhHa3VnYnF6UmNYR2dPRHBFY1ZIV0w2M2d0VnBRNkVOWEVFRHh0WlJlOGs3VG1RM1p3aDZHOTRudjNsbVRjR3ZpeWY3LTJ3X2t2S3dQeXBmbnVsZE1zeEJZaGpMYmgxNFJLbF9SQlRJNkFyWElFRXNoMTNBbE1qM2VGZ2w5UmFoRXZOUDlSNG1zdG9YZWNzTUkzOERWOXlxb1lE?oc=5",
    "prio": "À suivre"
   },
   {
@@ -66,19 +602,11 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Marché & économie",
-   "title": "Meilleure assurance chien : le comparatif des 5 assurances vétérinaires les plus couvrantes",
-   "source": "Le Parisien",
+   "axe": "Réglementation",
+   "title": "L'assurance sociale de Quảng Ninh publie un manuel sur l'assurance sociale volontaire",
+   "source": "Laodong.vn",
    "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTkxNQzhfZ0w2SWxpdnlrcXZxeU5vSGtDUlNmbmNaVjdIazJ3Y0Z3eGtzYVhQLWlwUkp1NXFnc1ZJOEpzZVRldGFERG42Z1lqOGJ4MmtKSUVNVkV2SXRwTEdUb2J4SE9jSHJiM290eG5SRHNGMVVkTDlrR19TZU0yaldMdE51a1lCVDJBTzlZZHM2bGtqZHNJSWlRUzgwTlBVNHNTSHNNbTZaWGlURy1zdTJMVkxEeFNPVjFkVWxUTHNJV3hmaG9wajdvVkFneGh6RDhqS3QxemVzaXl0eWcwVTdSREJXS1o5b0UwZ1RqeWZXbnp1OEVkUmR2MUE3RTlWeDVYT1NScl9iVnRVbG5NSnJ3?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Dreux : Jday et son chien Natchav capturent la France en images sur le marché",
-   "source": "L’Écho Républicain",
-   "date": "2026-11-29",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2ZwMzRpTEFKVjVQMi1XNk0za3ozdUdidzMwV0NhaXJlQ2l0dmUzeXI4dmxKcXJFcXhwSEZmeEpnWGg3R0tDZTh4SEVyMVp1WEtLc1RuMkZYRF9XOWs4TkNRLTRYZTRSZ3MzMVpyNWxiSHNVN2RfVDEybllhNzZ0U2E5bzB4aGpuWS15QTAtcGpmQXZKT2FnYWk0TUpsdTlSVUdvbGw5WFRNVXpNTGdzNEs5RTdqZmpvWHdtemFMY190YnJoVUhpaXZvM29XLThXR3Vj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnd3MmtxeUhLTjhyZ3AtTm43SEk0QlA0czg2dzFsVkNJbFB4MjhObkRaZHVHbkxveW1KX3pnbVZWMDVCdWZhdWdQdFBjRWVWSURGaldleHROZ1BwMl9GZnlIV2JhbXVicW5iMW5pbUpVTXhNbUU5anlwUWoxY3lXQW8ycEs4SHBZMEUydEtjMTlZUXVJVnVnS29EcXo0cmtIY3BfQm9yRQ?oc=5",
    "prio": "À suivre"
   },
   {
@@ -90,11 +618,11 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Produits & usages",
-   "title": "Votre médecin n'est pas conventionné ? Dès le 1er janvier, ses ordonnances ne seront plus remboursées",
-   "source": "Capital.fr",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGEzS0hoWkdCcWRkQUxuUzlBUXNyS0FmQXl1UXBjQ3BINkdFdlRfNHBaTVRsQmhsWTBFajN2SnRSMTRvQU9ieUpxOEZlaGNMZUg2NW5hUkNUYXA0MXFNRHZ1N2hURzZScFdGNGdMLVlBX1ZzOG9OaENpRGVKRDdGZ0FiUEpweFg5MDZsUlE2OWlKOW5zNHhBTHVQRWV3cVBJRDVQU3dlYkNUanpqUk9JSVZvUHlCRWctTnoyVWFWRThfeEVodVdNSXJBc3ZGM2VPWkhCLUNwNXM0bk02V0RRSnhR?oc=5",
+   "axe": "Concurrence",
+   "title": "Conditions générales Pacifica, Macif, MAAF, AXA, Matmut… en PDF : quelle version s'applique à votre assurance habitation ou auto, et que faire si l'assureur vous oppose une clause jamais reçue (2026)",
+   "source": "Hassan KOHEN",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVlNjcEVhS3YzLVRpdzdncDdJbW8tcVlLRkhocXZKSlYyeWpOT1Jrd3FRZ21uY3hZVXNobEZGZF9JZ2dUd1loME40MnIxSmhubVRrRVJDRkMzTlFBVTM2d0xtLUlrWTk3eWtvQmpQeXF2MTduczJmT21xZHl2RmZlekY1azBoUTlxYlhRN05ZUHBielFZN0JINlNlTGFsbDZldURVU2pvY0FmZFN3WEVzakJoalJ5aWNPS094eFJxZTNTM3hoX2NLNWxYc1JFVmZYRE04?oc=5",
    "prio": "À suivre"
   },
   {
@@ -106,44 +634,12 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Concurrence",
-   "title": "AXA prévoit de supprimer près de 150 postes à son siège mondial",
-   "source": "Le1.ma",
+   "axe": "Réglementation",
+   "title": "La nouvelle réglementation fixe les taux de cotisation obligatoire à l'assurance sociale auprès du Fonds d'assurance contre les accidents du travail et les maladies professionnelles.",
+   "source": "Vietnam.vn",
    "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHZ3NHl2bldhYWF2Qy1CSmphMG1IQjFTbFBBdExHT3FjdjhmTmtxa0pVYjNZbjd0TFF2RkdJRm16THV5cjFmT3NvV05uX1l6YXRQVlRvS3BoXzl2X2cyblhTRTk1VU1iSmxCZUFrTXJmcVNYSEJURkNhV3hEY3gzcHFFdFlvQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkdoZjN0OEc5LWpnZWVITnNkWjJEcGhweWgyOGhKSkFzRjVCNGNYRGJPVWxEUGVtekFtV0l6WlY4cV93eURDbk1OVktJMjBpSjBnV29mclE2R2pLa0pDYlI1ZzdaUXJRN1hZQlp5aXdZdVlFRVRqbzIzUTUta01Sd1laSl9CUHhtbl8wYkRNNUQzYzdjTFZ0M2o0UUlHNEhYaHQ1QXRYSzU3Z3c2X3M2b0ljVUc1ZVFWREhQT1J2ZEJCWTNnbEpF?oc=5",
    "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Asteroid pour la finance (2026) — Cas d'usage et prompts",
-   "source": "Brief IA",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tZm1yV0VULWQ1aGVXTE92NEpOcDFaMndWLTItclJfVzlTbmVzTHhYWWNOQ01FVUxRc2xGdnFVZzQ3VDFVLS1vX3B0Um1vM0xicEFHd2wxeTRkZFk4Y1Fz?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Dette, déficits : L'État peut-il prendre votre épargne ?",
-   "source": "Weelim",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZXJFR2FXd0tOaFRZeGVtN1ZNSE9YZTF2OUgtV3FLRm5mcVBZTlRBcWVob0sxdFcxdVNHazdIMUJIYm5kaVJVT0JubmFyZFdXUmZEc3NWQ3doX1hSQ19PbmxEMnRzbHR4S2t4cmRNY0tmT1FKdWFON1ExRy1lem5CNElLU2tSRVd6aHp6SHdFVUM0V0N0RVE?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Volkswagen ID.3 ou ID.4 rappelée : sans cette garantie, votre assureur ne vous doit rien si elle brûle",
-   "source": "Selectra",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEZ5OWpuTVVEVzdVRmtZX0JldGJ2WGRFRy1OQVNCUzlETkt5VUFjanFUWE5ScEk2VWd3NUt0dzFERGxsZzI3X2ZOSWd1ZXZXUm1SV0RIWEdJTWVndzVGU1RObjYyb0lsaWp5dHVmcE5uTUR3VmwyVnppakhoRXdmUEVxUWp6M0lrakFlWTIxc1lobTRFWWxJOF90c1lxejA?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Prix des carburants : 10 % de hausse va de pair avec moins d'accidents de voiture et 2,5 à 6,8 % d'accidents de moto en plus",
-   "source": "JeChange",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjF0c1Q3YjJaMTI2NkNsX1V1NnZtXzd0VHZLQ1UzUm5CejltSGN0RjhuWmlmRnBtaEc0VEdZTWUxQUFWS2hkazZfTkV0X1dPVUhDYkpsTk0tdWJ5M0VEM2NxdTNFVk9kMi0yM1hEOEdDRF9BSUtOZHJ5Ym11MnhRdGVwcE1vaENGeXJNbnlTUmgwaWJ5bWtiakJRTm5pV1JaeGE2N2R2ejZ3ZXVsNE1WNmd5amxzSmF0VjRFYg?oc=5",
-   "prio": "À lire"
   },
   {
    "axe": "Réglementation",
@@ -151,22 +647,6 @@
    "source": "Vietnam.vn",
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHSFU1d2xwNWpWLUU4U1N1SThud3QyR3dBU3JEOXFDUkUzcmQ0UE1wT3pwVFNJQ3czZkNqUDBGazR2c3gyVGxxMTRlUzltMmZ2VGhjd2xVSmcyRXNsc1NNZmI2a3RvYVp5YmwzZUdQTEszVWhWdkVFSQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "Maif, Garance, Matmut… Découvrez les mutualistes labellisés « Meilleur conseil épargne » 2026",
-   "source": "Challenges",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzJyOFBBbmw0Y3p4ZG56VjNQWGw4bDU3WjFqYVFTLWpDLVJkRTI0NGVyNzRlOHpKSlZHVFo5dlU0R3FTR3pxSjFXOGlDUVBLOFkycFRGbU1wV0dSZnhEdTE5TDRXVHZYcG5seXhJVVRqN0ZnQ0tXY3ZMYVRFdlZBbDgyTjd2N2dUNDVwNU1ZZ2taN3NMeE1vS0c4ZFJ4QWJxT013akNQTlFDV1JQTnlDUkhUaUhNLUdOaU51VWFlNnhfMUpDY05hQTR5cE5XakxmNjlBbExXNEc0Q3ZqUGJTRDFWWQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Malakoff Humanis Ehpadiane : une mutuelle à tarif unique pour les personnes âgées vivant en EHPAD",
-   "source": "Top Santé",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOE9IbFI5Rk9QMGhUSXVrRG5iTXNpaHVtZ2VTbkxJYUcxRUFRUFFqeWhkV2JSUmlWZmtQX3NfQldLNXBzSG5ERVRSUk1tYjRpVUZtWXJqM2lfbHN3VU4zN1k3c1hMZ09sNWhzZTZzX3Z1SF94UVI1X3NyeExwV3BQbmFLTUhOYk5jZDlqYzFlVk5YUWhXdjBFc2hKVTNfVVpSNWE1b2xva21OUGVXSUpfU3VPOHBqcVcweV9CMm9CTlZrVGxpWk12Y3JoUW5lOXhFRnBGMlZOTmJ6cWdOWGsyNURhNEtMOXFjTEZ6VkN0TGJ1UlZaT0s0SV8tQXVqTjdGMkpyM1ZScUl1QVVQMnFMYklJMXNTWlRFellRa0pGQS1oTWtE?oc=5",
    "prio": "À suivre"
   },
   {
@@ -186,19 +666,11 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Produits & usages",
+   "axe": "Marché & économie",
    "title": "La voiture la plus fabriquée en France est une Toyota : 212 000 Yaris Cross en 2025, la Clio, elle, vient de Turquie",
    "source": "JeChange",
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU202aDF2dVN1WmxHSDh2NjFHcERyeldYa3ZzZFdmQ0JsRXZkR09zMmh0RmlZX0doYmI2SzBBb0pNRHdWdHpmUXlmVWc1YV8xZmFXNnJodEdwWnh0Z3JncGptTFctN3JQMDFDNlJkTUxPN1Zia0FQSHQ4UU9CWHpkSXlYQ3B4aHJfZDVkNjRXY2RlS2NfVTc1clA5alhpNEhkd0FKSjhKaENkamFzUWZQM19Cd0Y0dw?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "CAC 40, SBF 120 : la France en crise, la Bourse en fête",
-   "source": "Le Revenu",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWs5QTNhTlJVaGpCblRJdk1BMmQ0akREUEhIcTlySmJaOUV4c2xub3hZWFNIdE52cVU4cUl5dy1Fa0MtR0k1SkljeTk1dVFJWFJyMjFpS1R3UkV4RTYyRWZUeXRxenJNUlNkZ3BrNnJLVkFySG02VzNDdVVrbWZ5ZXpfZUw5aktSOTFzdkx5eUpVQmIxWFhB?oc=5",
    "prio": "À suivre"
   },
   {
@@ -210,19 +682,19 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Có thẻ BHYT nhưng vẫn phải tự mua thuốc: Bệnh viện đang đẩy chi phí sang người bệnh?",
-   "source": "Vietnam.vn",
+   "axe": "Concurrence",
+   "title": "Au cur du métier : Anas Hammouda - 2010 - AXA - Polytech Angers",
+   "source": "Aerocontact.com",
    "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeERjNzFPb1pTNjdzcVJtbzBTQ24xVHZYX0Jqd19ORk9CQmsyWGNIM2hpQnJ2U3dndHZYdVBzaVZndTdzdTB0WHI2dnZDam1TZzNrc3dGdW5BUVQ1MExtRDRRWERBOHRVc0ZEUVNobG9qVnpqQ3NUa2pzWEpCZThKeHQtUTQ3NHlTMnViTWlDZE44SGxoZ04wNFNER2RMTVp2SGEzSC1kX05DTWxQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejN1a2h6MFpDc1dYQ3MtRVA2SmZPLXdCMjRydW5iZlhUb1JEV21PNG8zNjZqVzk3bm1YQXJ3ZUhkXzZBaS1ZQjE5dW1VdnRMSTJjNE9zRzFHSk4taFJJanNWWXBkSlA5ZmpDaXkyVThGaEhlc2I3MF9uQnJCZHhTM3JXUUE3WlhU?oc=5",
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Plus de 3 045 milliards de dongs dépensés pour l'examen et le traitement médical de l'assurance maladie à Quảng Ninh en 2026",
-   "source": "Laodong.vn",
+   "axe": "Produits & usages",
+   "title": "En deux ans, le coût moyen est passé de 565 à 818 euros : Pourquoi les propriétaires de voitures électriques paient plus cher leur assurance auto",
+   "source": "TF1 Info",
    "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1NCeWNCWXVxSHdfYkR2U1Itdkxpek1WOTNySWZIMENnNGtnYy0yeEVhd3JsZWJyTWQ0aEdFXzZRN3FXTlU2dE8wY08xazh6dUduZkN4NDctd1NIUjJIMXJaeXBlNzYxTS10UDg3LWl5aHQ5b0I0TjQxS2kwWUFibVhUOThVcHBMY3pLZWlrUVN1X0pTdXRQeWh1TmhHY29ibllXeXRBZUY1LTZjZWdNenln?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOUVRR3REVnZiNkVMUnRxbXFQSDhKNjFSODl1X0NEblBnczFfWXBWVzljeG9ndmdDTGpvSm5QbklPdk1YRnYydzZXa0czdU1GOXNXd2tEYkM2SG12RmhsRmtzS2dhOTZsWHg1MFpJRHdvSzNqNTZTTVBLUlI2Z2htTnV5WWtjS21UbnBzYThyeG9wdTZvZ2poMVc5RU81eUFUdlpjSHk5LWlycmFpSXVxZ0dLRF9SMXRvNG90bkp0WkxNd0tHV0l1Mi12WTFJcURGempJYW0wZU5xd2libFZvU2Z1V3NZUDFURkZOSGdlVDNwOFFwelZOU1JGNnNnVWFyaVdMVDRLOVVCcjAtOThVVHVmMVhwVzQ1Sk1F?oc=5",
    "prio": "À suivre"
   },
   {
@@ -234,30 +706,6 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "À compter du 1er décembre 2026 : une nouvelle réglementation relative à la classification des salaires des fonctionnaires sera appliquée.",
-   "source": "Vietnam.vn",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2Ftc2dCaGtzS2JkV2N4cjNXX25aSW1WaHE2R2g5ZkpoWmUtTDdNdlBKMzg5Ty1iQlZKZm9FNFRDdE13Mm1weGd1SWFoalU3eFM3Zml5OTRpOXR6RzcxR0hOTnhTYnFUNThnckg1VUlPMjdhaUlOU1hwcnpITHRZbERfSXhEZlMxLXM0WUZRLWFHbE0w?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Pourquoi le Téflon a échappé à la loi PFAS : « laisser le temps à l'industrie », et un bras de fer qui se joue d'ici janvier",
-   "source": "JeChange",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3EtSDBmdFlFbVlTa0hhOEpWZHNOcldvWnh1ZE5ORDJqUlp5dXpBazZWMWp2c2J6SnhHWGJhemF1bU1oZUM3cHFoUXV6TE0zM3JhUTFUbEN6TjVyUHRrYnl1LWpTMFRnekkyZ2Z5R1dXdkdSUU10LTVDOFA1T3JnTWE0bV92Z09PcUhHTjE5MGdQaW9FbU9LcmlKRDN4dXJvOUNwdV9nR2J5MWxyelBvVlBFYkhRYWtqX092b0dqaE81amlpOGc?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Le sabotage russe en Europe a augmenté de 16 %, les cyberattaques se confondant avec la géopolitique",
-   "source": "Cryptopolitan",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVNhSTRDLWVTRXhVNWJJM2JoOFVpQjhxNnY5aGozWVNobWpoZDY5VmNuQ3ZMVko5aGs3bHV5MXZpcDV0dUNVZi1sUEd2alJiaE5KWTV1dm1kNWtnWTI3X0FHLWMzOVFoUy1nTnB4aHE5N09uaS1RTFBTLThiM2gxa1BoNElVcExCY1lPNkFEWWRheXJVb2NfMjN1RTV1VXltVk1WX3pVbVZfQQ?oc=5",
-   "prio": "À lire"
-  },
-  {
    "axe": "Digital & IA",
    "title": "De l'usine à l'espace numérique : de quelle couche de protection supplémentaire les entreprises ont-elles besoin ?",
    "source": "Vietnam.vn",
@@ -266,7 +714,7 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Produits & usages",
+   "axe": "Marché & économie",
    "title": "Meilleure assurance chat : le comparatif complet des 5 contrats les plus fiables",
    "source": "Le Parisien",
    "date": "2026-11-28",
@@ -274,12 +722,12 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Nouvelle réglementation concernant l'autorisation des versements de pension.",
-   "source": "Vietnam.vn",
+   "axe": "Digital & IA",
+   "title": "Des chèques sport aux cyberattaques, la deuxième vie d’entrepreneur de Rodolphe Lechat, le fondateur d’Hexeko",
+   "source": "L'Echo",
    "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGRzUVdIOHpwUG5Lb1JtWEl2aHVVbW9oakFna0xIRGY2Ui13TENURlFnQ1dFNHlUZUpKN200Qkkwb3I2N3VCZktEZnNOaGIxSWFycjJuRTJGN3AwNVJTc1RtbERlcU9RNVdndS1jd1pVbXFzQTdVaE1aX3NXSUdKeWljVkxVUlRD?oc=5",
-   "prio": "À suivre"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTnlxYThUX3FQZGljOVk2NXZkeHFnc0x0YkRvX1RXVmRlZmFBSWxoTFVGalJYdUpiMkM0NTBkc1MzNnExbUN2NmZITFA1QU5GSkhPbXVMYWsyLWtZcHk2ZUN6UmU0UnJ1TzVNUWtrMVVscXY2aE5Mc2ZxNFhBcGQ1eWdOOFVmZTZxRU5yNEo3LXAwSVF5VXZQdUpkVGpIdDY2VHF4R3BuRGtrODlFMWtSQWc0UUVuc2h1elVXLXIxTmIzdFVfRjRKVVpWUV9MeWtyS0x0NDNtWUhLdzMyMGE2LXhzRzZoLUFUd2kyVGpSQ3BWQ1NabWZobGVjYw?oc=5",
+   "prio": "À lire"
   },
   {
    "axe": "Digital & IA",
@@ -298,28 +746,12 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Digital & IA",
-   "title": "Assurance qualité dans l’enseignement supérieur : l’ANAQ-Sup revendique près de 2 000 évaluations et affiche ses ambitions pour 2030",
-   "source": "Seneweb",
+   "axe": "Marché & économie",
+   "title": "S&P abaisse la perspective de la France à négative face aux difficultés budgétaires - Actualités et statistiques",
+   "source": "IndexBox",
    "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQY0ZjTk1Wc01IVFQ3eWtFVmVkMzFuSzdoU01HNFFtNGNYWUR1bFFraE9MZUpPdHB2YktaR0l1dGloWEg2SkdoS0R5ZW9MTmNFMnBwdVNpM2tKZnpRbExlMXhrWjF1SHZoTXZ1bFdXT2c4RFF5YXJfT0VOUU9MYkFCV0V6Q0FRcEdfdVUyd0VqOWRZMm53S01pUjByVFo3UDR2WG5xZWNyQVoxNl9NaEl2cEhBRDJOUFdmQW5tcElBeUlfejVHV0FKS1BPM2FhcXNYV3JrNF83OTdJWDIxX2RUeEhHSXMyRDFXMk5SRE5VUjRZTThxWUNWUmJTNC1kNlpZYjc3UnJBMmdvNHNMZVlnaVZSUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjc2UEdMa3VocFYwLV9Ubm0wYmlaNjZQU2xwUEFmd2pDdi1WVi1fdnZReTJUc2lFZWw1ODVfRV9SZ1BkOEdubG40NjJ5ZDV6cFRmWnEtV21qU1N3Z2lZSjBhZUt2R3VMQVBQSUJOYlFzSjU3MVVHQnBULUdoSTg2Umk4RUltYlRLQlJsSk9YYU15aGdodE5SNFEwX2prdVJ2VGd3?oc=5",
    "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Sécurité routière : réglementation pour les trottinettes, gyropodes, hoverboards",
-   "source": "Mairie de Larmor-Plage",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMThIcXplSEZoa01UbTlPQTNQRFc2RmFUUkZ1RFZodThpdkdFUHJtOUNwWUhRTHNfVG01dVZ0ajQ3aktKR3dBR0UtQ3dvcHdFckdwbmtDZThodnk3LVE4Mll0RmhLb1U1b2FDRjBkWDBYMHdSaXA2WmNPWWdKSzVLWGJpV0JCMEt1NmZMbEticVNuYm5IWVdYTGxQMWs3V000RzZHY1EwMy14dTBjdFVjTnBfS0RiN3dV?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Mise en garde contre un risque accru de cyberattaques utilisant l'IA pendant le Black Friday.",
-   "source": "Vietnam.vn",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0REQko4eE52ZWlZZFdCRHFDV2pkbUxhRkYwemhJRHJkNmpXZE1Fd3lSUWNRTm1iLUd4NW1YdXB1U1pLTFNWQXV6T1NqVmdGbkVFRWNqeW0yRG0zTTBKNkUtdTFySnJZd3lEaXg5X1ZDQTc5VXAtVjV0T1lia3Q2YmNudTNWVUU5SFRPZWtrb0l2ZjgzWFhhaVhnemtYdzRyUVJQRQ?oc=5",
-   "prio": "À lire"
   },
   {
    "axe": "Produits & usages",
@@ -327,6 +759,14 @@
    "source": "franceinfo",
    "date": "2026-11-27",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeE1kNkdjcU1FalluZ09meXRlTG51X1A3TXg2V0ZZVkNuOExfQ2EwY3RTai00TmZXQ1dhY2gwYlhwLUhwZnpyTTZxamNfUEUyV2RMMUktc0pkSmExbUJoNFdqUUNSaFV2TGVWb3QyV2VlNy1oWWtkSlkzNEpyUHo4M19uN1Ewak9OQ2M3dUgyNGFWWnRBUzJOdWJJNG9McG8xR3dBYmgxeG4taEl5VzgzWURhT3lSTFA1UFpMaW5wME1VeFZqYXc?oc=5",
+   "prio": "À suivre"
+  },
+  {
+   "axe": "Marché & économie",
+   "title": "La commission de sécurité valide la réouverture du BHV Marais à Paris après trois semaines de fermeture",
+   "source": "franceinfo",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVmpqaGE3VjlkQlNpTWZmQktsWVZua2NIZGdKbkhTRXpuRHR2S01ja282aXhpMmxRclItaW1NZ0FBTUhoZ2w0U2VSZUUwd0RuRE1VYXJDNjcxNUJ2bi1hZUN6SDZ6cXQ0em5PbDlJcVFtcy1kWTk1VkJoVE81SFlMZ3ZNVVhmcDYyVGlBVmM4Q1Vpa19lLVNOcEVOczVnUVBTTTMwd2VKVXFtcXpCcEdUSk9nTVhGNHNwYmMxSzBhYmw2Q3Y1TGFiOXNsZjhZS3VoNjRDNHFWWjFOUWFzc1FqbG9HZXBQZw?oc=5",
    "prio": "À suivre"
   },
   {
@@ -338,44 +778,12 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Concurrence",
-   "title": "SMACL assurance, mon compte et téléphone : quel numéro pour un sinistre ou une réclamation, fin des contrats de particuliers et lien avec la MAIF (2026)",
-   "source": "Hassan KOHEN",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZi13QkJNVFdsd1lGM1BfVXF6clpIZmVsQ1JtUlhtWTZfaXJrTjdnS1V6YW9oLUpobEhsd3pYZjM5a0NyZ0QwWi1ra21xX3lZY0FFd2NWV25zLV9OUm9FbUE1TVVlZjVPNlNaY3RWbmJZRm9OcHVwcmNkSUpHeFU3N2x2LURIMWhtbmVmT2F2V0RPZEVoREl4WVJEVzlyNGVaUjhjOFk5RU16MTVuWHBNalZPQ21mcEJKNDEtRlVSUUhIT05MZWd0VGVoYjJERFE?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Digital & IA",
    "title": "L’INAMI s’intéresse à l’IA pour lutter contre les fraudes",
    "source": "Medi-Sphere",
    "date": "2026-11-27",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHlCMEhfTW9kR2sxRWd1WDFxNlhUT0s5OWFkcGNKZFB1ZFIzeHQ0bjM4YmM4YVNOOWRQR3ZxNi15ajhWc2sxS0J6alJCaE93cFQ1ZGxCMlZZOVRCbHowLUlaaEtuM0JsZmw5WDlocWxIT0VfeWtoY1dHMHR3aFl4dFdzZl9OdDVUeGhMZGR1Q015Ylh0bExVUDF6TGZmYVJSUHU1NHRrdWwtVHdGaTdTNF93S3pUSTZuN0ZfaWhB?oc=5",
    "prio": "À lire"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "AXA: Objectif de Cours et Consensus des Analystes | CS | FR0000120628",
-   "source": "Zonebourse",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LbmloclFxQ21wRHp0MWFCdTJ3ZmI0eHBHX1lTakJranlOOWUtYlU1Ynpqb2lXS2NZY29GWTd4Y1VCMk9UX3VZOXVYVzZ3MW95WUk2VVJBVHpCdDR5WV8xMzFIRWlMQlgzS3Zr?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "La Data Room : Avec 16,8 milliards d’euros en octobre 2026, les cotisations d’assurance vie enregistrent leur deuxième plus haut niveau jamais atteint pour un mois d’octobre (source France Assureurs) - 27/11",
-   "source": "BFM",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOQjh4NDNCZlpDREdDM25wTlphTzZ5M0RTMG9LcGIwWkxsYk1QTVZOMlhIV29uZkVIZGdqOHBIUzhpT2dtZlZmMDJvU0pJekhTa0dhWjFPbVNTZmFTbGZWZFg1cG4wQXdHMmJGWldiOFVseFNLd19Cb2hYejY3STdPYmkyU0d0SFZlQmVyeDd6NU5mMzlHZENZU0pHa3I0LWpLd2xneUNKUGs2Wkg0bU1QQlhwNmJOSzFldkRDSzF3bGx6WDhNaXdTWkNPQlFianl3SGRZak10QzNLbFNHQVBzTWU3ZXpRaUdHOEtwcGF0X0JodmdJd0NlN2FMR3ROSldMNEpELUxPTm8tb3NVX3AteFhkcU50TFNRamQ5UzBUZ0FCalhsN0RfT3phWWVSWGhKTWZYdVEwN0dCR0gwWWVKb1BQeElfU2lEeDhONGNZemFkSHhOMnQ3NTdTS1ZsRWpCOFlpQ1lmb1ZGdWIyUFhXUUFwdjhvZHFLNnFBcS1QcUFrQXBMaFN3ZENIc08yT1RWTEw2NVV1RG1GUQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "AXA Cours Action CS, Cotation Bourse Euronext Paris",
-   "source": "Boursorama",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUUNTZmlObk9FNUVUaTRiQWpReWduWEpNei1jbVpwUkw2eHVIUjhGX0pLSTRsVExXRDg0cnAwSjR0eERodWJSRjI2SXdWUmhn?oc=5",
-   "prio": "À suivre"
   },
   {
    "axe": "Digital & IA",
@@ -410,30 +818,6 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Produits & usages",
-   "title": "Assurance dommages : Un marché en pleine bascule",
-   "source": "News Assurances Pro",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzAteUZtOUxzekIyTHJHVUhKOEZOdnZBNVVab2pScHM3eEJ2XzhIRzJsZHphRTVmRDRoZDJDa2tDdXVIa1Nac1NIQ1lxVjdkQ2h5YUxjVF9SN0JEeHhtTFhqM0s1V2swbG40elJWMkpsV2RQNEVLNmhnZlNDNGdTTUVQZm5DSUczbjBHdWdiVGtxcEtyQkJ3?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "La France est entrée en récession",
-   "source": "Bourse Direct",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2xnbFhlSXB6U2lnNnZENjFfR2w0X3lueTE4SlFQM0I3NkJtdVNoRXlGeFhMOW1GanpJVmozMFRaZld2UVZuUjlCYktST3E2SzRKU1lvNWJZeHJtOXdzZGJzMkd2NDBBSXV5dXh5YldwT1lhVWNsQWJOd0g5RTZXd0NqallxSmoxaHUxSkhOcGczSU9nbHBMRGQ5UVVxbFNTN1FjZEp4X0d6VGxSS3puUHFhUV9RWHZaZG1vUkJEcndGSHlwX2MxcVBkSXN6ZVVQRVFMOUZ3?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "\"Elle a découvert un arbre dans le salon\" : un sapin traverse un chalet en Haute-Savoie",
-   "source": "Franceinfo",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTFFVdC1DbkhEQWVQSm5SNWttSGNOTGk3M2Q4TDNTTmZSamdHT0tLM2xlSXlWZFd0TWg4aGpZeEpMNVZjWVlfdkU1cHp5azFRUTFNdVd2RDV1RktRTnZ3aURuTVgtTDIzbFJPYXlpYmFWVWUxVmh6S3hwSm1vUzBzTHE3eWZkSjgxOTM5ZDdCZ3c2S0dpU2sxNGlMVlY4QklPcG93ZGx1LWEzQkxWVHpkQk82S3dwa1ZMMjd0SnJjTlMwQmQzd0ZZeC1rQlJIZnlq?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Concurrence",
    "title": "Groupama : les syndicats signent le projet d’accord salarial, malgré la déception",
    "source": "L'Argus de l'assurance",
@@ -450,38 +834,6 @@
    "prio": "À lire"
   },
   {
-   "axe": "Produits & usages",
-   "title": "Résilié après un sinistre : la loi donne 1 mois pour quitter aussi l'auto, la santé et la scolaire du même assureur",
-   "source": "JeChange",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNno3S1JPSjlUckIwZzdGME5vUl9wZ3ZRT094WWpTR3lDMHZFNEkzdDQ2cnBMaWlpam5NT1F5VGJhVVZXTTdodmxnSllCMVpfS3BsNnFZVnhERGVSWm8zWE5jNzVjTnpKUS1wdEw5TGVvam5oY0M4TXhUUWUwZ2FMQzBFWDg5ODlzSE9IZFBxYXduNU1HdWtWb21mVTlYZS1EbXpVZENEQ2MyRmk0UXFLcnNQbEhvdk4zRFlvQzNSWQ?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "ESPAF Business School, partenaire officiel de l’AICD Summit Tunis 2026, place l’IA au cœur de l’assurance",
-   "source": "Entreprises Magazine",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa1BSckhTVFh4QWFodEJMN1FzSEk1S2hIZDdZNHN4TmkzcGFJY2M0RmZrSHVXblc2TWMyWGlnSUJmVy1TV1NjeE16Z1luRGRyMVdsTEd5VmVudUViUXVuaE80OWc4NXJPTnRLVkdhRkl4YWFmbUIwTm5rQlMtb3lNSkU5dWFCNEhjMlRCWERwMDdPSFNBZHI1TXUtTk5hSzRFa2Q1Mjc5bng2dzdacldLTkEzQ0JnMmxYcmtweGUwNENlSGV1TlVobXdqM0cya0pnMDI2VGpR?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Assurance-vie 2027 : taux 2026 des fonds euros, classement et rendements nets",
-   "source": "FranceTransactions.com",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHROSTBpWWJ6d09WLWlRQVp1R3lhbEMyMEc2eE1pRFdCVl9nU1N4d20wdVd5T0Q3UHByQlBudU5vMVNuQmltcnlIYl9mQi12OXBRWEtXYXkxNHJnQTdPLTc2a1JXTVdsV2c2UG9jRU9LRzU1eEJNSkEyc0E0RmoyaGlyb0pNY3BfVUxrblRQRU5iMF9LQ1NjVlVYSzk5dUh1OFFtaGN2YWs2Y1JnbFE?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Voitures de société : les entreprises pourraient payer beaucoup plus de taxes en 2027, voici pourquoi",
-   "source": "Auto Plus",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzhlM0EyOHdfdHlSM2lOMU5lY25kalp5eENKbWVnTnBfWmxET2g4QUZYNW1UZ3BMMFRnbzBlNmJ4V2pFS2VvM2FYNGFnSXRRWHR6VGRvckh4VkZueV9YY1YzSjBZQVc1X09rOXl5amZPQ2EtbkhyMFBPRUhndWdMdHhEZ1lNMFFPVUtnaFBndEdfSHhoekpuelRINmZNZw?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Concurrence",
    "title": "Le groupe Matmut se dote d’une société de réassurance pour diversifier ses revenus à l’international",
    "source": "Ouest-France",
@@ -490,15 +842,7 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Produits & usages",
-   "title": "Mapfre a assuré une couverture à plus de 8.000 accidents de voitures liés à des animaux cynégétiques en 2026",
-   "source": "Demócrata",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbHhTSC1WczNvbDVMcmtPN3dsdEUyVmVral9HTWc0VHpNM3NhSlk2MS0yZkFNY0J0SnZPcWE2U3RkY2hkNDhHb095NzZkZmlJd2ZMbTFabW1XQ1JxLVIxbjhhcFJjRXVQeDRRcmEwaVNjTXpMNm54dEVuQ2NpQUFyd0c0bkdHd0x5bjZxM1ZGZWxmU3ZRNUREQ1RkREd6THNNRC15VkVBeFQzUEowYTlBX1dKSGlNVWtFaVBpUnZ3UkNNZkRRYk1EZnk3U3I2ZzB2enRvejZiZ2JpU2RPamg5ZXJiYl9DZDJ3TUV2MVdlcTB6WlVDMTJIb0lORdIB-wFBVV95cUxNbHhTSC1WczNvbDVMcmtPN3dsdEUyVmVral9HTWc0VHpNM3NhSlk2MS0yZkFNY0J0SnZPcWE2U3RkY2hkNDhHb095NzZkZmlJd2ZMbTFabW1XQ1JxLVIxbjhhcFJjRXVQeDRRcmEwaVNjTXpMNm54dEVuQ2NpQUFyd0c0bkdHd0x5bjZxM1ZGZWxmU3ZRNUREQ1RkREd6THNNRC15VkVBeFQzUEowYTlBX1dKSGlNVWtFaVBpUnZ3UkNNZkRRYk1EZnk3U3I2ZzB2enRvejZiZ2JpU2RPamg5ZXJiYl9DZDJ3TUV2MVdlcTB6WlVDMTJIb0lORQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
+   "axe": "Digital & IA",
    "title": "Comment faciliter concrètement l'export pour les TPE de la région Marrakech-Safi ? | Forum Économique Régional",
    "source": "L'Economiste",
    "date": "2026-11-27",
@@ -514,182 +858,6 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Digital & IA",
-   "title": "SAFINUM 2026/Cameroun : Développer des produits numériques d’épargne, de crédit et d’assurance",
-   "source": "Digital Business Africa",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFJmZXVrOFRUSUc1ZTYzTGRRbnlGM3ZlZWpVV1ZKdzJWaDZIUUl1NDV3Y21HODJKcEkyU2tSMlpYRXRTZzg5aTVTRkRzWW5tSHRhaldvclVMck1RWGRLQTRfbDhMb1FjRjRqbDdNOTRKNVZEZmhpbk9WMTRrLW5SczNDbkN5cTBLZThhdmRsU2d5dFdGdmpIdDdYd2ZPSF9PbThkQnItaXJPQm4wRFlDeVBhZHZ1Z3RLV3Nvb2kzb1pPQW8?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "L’économie donne le feu vert à AXA pour transférer son portefeuille d’assurances pour animaux de compagnie SantéVet à AXA France IAR",
-   "source": "Demócrata",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU09jUC0ybnB4b2tURzBGWm85WWl0dDhRbklhWG5xTGFJUW8taTdLWnJaRWZpQTByT1BkZmR4eVg4TDdENGpKS21GenlhdEM4TnJkT3lXQVBPb01ER0lXTC1rTEZyS2RIalJEa0NNZ1h0eGZqbk5ScE1Tam52ZUxFLUMxZW94bW1TVFhrbXNEWmc2NW10ZHEtYmstMmdLajJsdkdIczdlOFBnUjQyM0VVbVpCR1R3QnEwUm1ISjZTZEsyeDdxV1RMWVRaa21icjRyMjRwRDB0RkV0U1Q3OUNIcE5MMHNObG9RTmNobFhPaXBXX0pRUXg1emN4aHBDWHfSAYQCQVVfeXFMT2UxcFk5eGhGQlo1cm9qU20wdjd2ZUJzdDZTUG9WdGRVNnQxeHRTNXhGLXE4ZnljM2MxdzRsV0YtZlVpQnRsOTlUU2N0OFF2Q3ItZjAzeXV1OUdiM1F5R3V4SktnMUYtVlB1X3lWV3VTVG9LeEFjTWIwa1BHLUJuZnJRaWxiRGtkMHVlTHRPQWZLSnFsclVsQmtJS1NPdGR5dHNSVVZIelZmQm9yb2NpWDZXTFVsRkdoOWM5T0xERElJc0JXWjAwS0hZMlhrOE5EdXN0MVJBdUNEM2x3My1mMVJKZGRBTVdqd0dCbkNMNTJTSEdRNUJmR2Z6aTExblpGel9ReDY?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Marché immobilier à Argenteuil en décembre 2026 : 7,5 % de rendement locatif brut",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ1I1bkpBcjhRM2NtYXF6NkxKM3JxZXNoU2tJWkI1SklaeHQwS3B4TEZwZHZIVGV6NE1NTDBseVBKM2tCZDhtWmZMLW13WDJ1dW5kQ1FmeUdqbGxMNlowX2ZTd0picFBCcDZGaVY3SXduTkxiX0l1NWVOUXpDeXBzaGh5cjZicDNSQTdFeXBBSU9yVjFUeVFwb0tvdHI5RW1jTjQ4?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "En décembre 2026, le marché immobilier à Chatou : −4,2 % en appartement, +5,1 % en maison",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0ZUeGJhc21xdkpPbk13WEhSMzdxdlZVRHpzZDlWeDlkR1lDMk5EZDd0bFNsWjhwdUlER05ocldteHRINkZienkxQ0M1QjBTYUhPMmRnUEJUSzljQlRfdmIzbUIweEdRb21BcWtndmNNOGszNHRZOGN1bGlYVmZra3FnTEpSZjYwbVJVeXlfLTQxRWVZV0J0RXhlWFR1bGZMU0RrMkNBbjluRVlZ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Marché immobilier à Houilles en décembre 2026 : 5,5 % de baisse sur un an",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDI2V0EzeHFBMnBLRnEtM1hyNWcyb0ZEdU1Gek5WejlzM3R3d0FyVV84WW9SVjQ1SHBRZFBVSUtFV2czNFh5SUR0Vm1kU1VwVGFyenEtS2pja19LQmlVYkUzT2xGTFVlMm9XWnc2RjJSNUwyVFNFeVYzSmhvci16c2N3dGJGTGR1czhtLVljdmoyUy16RmVNX083SXZBZ05ZRUdSS3pFYXh6bzlPa0RvNEt3?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Marché immobilier à Corbeil-Essonnes : 19,5 % moins cher que le département",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFpVNUtleVVWY1BiYUJmVE9pbng5NFQ3OU9FZTNoUTBka2NkM3NpQlQzVWl5NVNJRlRqQUxkMUIxZWxXUkh5WVI0d2Jjd1RWSUdpMW5JbFJxYkJOX0hfcVNfcklLdGhIanBlODU2ZHoxUktUVF9IbE9nVzhTbGZTb1pSakgtaFlSTjRFdE0yOENuZXZxSkVwYktZckRqVmNQSmlIUXU4VTRJU3c?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Marché immobilier aux Mureaux en décembre 2026 : 8,2 % de rendement locatif brut",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkNyd3NvLW9Ham0wSHJaLWpZYXJ5NFVRSzJQVVdPQjUydEdGaTRIUWNJUTQtUkd4RmtJYkhDempIeWdKVlU5OGUyU3BCNzNlV1lzSjA4M1g2aTFQSHN4b3dJcE5yMm91SWpmQXA0dEJLelFqQ3dMOURTQWVnWURhTnlzb3M2dFVFRW1LMXlHRWN0YnJrcHk3WllhR2ZhX2VIUF9hcHc1T0pOWnBCWVE?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Marché immobilier à Mantes-la-Jolie en décembre 2026 : appartements −3,4 %, maisons +4,5 %",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHhWQlNqTXVjRjJFRmVObVpJalpaOHozNTZ2TVJYVHYxV1pPdWN6OUxva3puUHRsR045OG5TeDNDODYyNXluMldrNHlYUU5nSUgzMElhb18xTkZFa0poUWxfMTJwTERmRXQ5c3RGMGZrX2RFaEZnYVl0R0x3enY1UDJmM29FMk1RWEZFd2RKRHJhUERaRlVDQUVidnRrOVJNU0J4U0ZQT0RzUGhlR3U4?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "En décembre 2026, le marché immobilier à Noisy-le-Grand recule de 3 % en un an",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFpZcUNFQ2ZTY0NQd1pVMUNuNmVjbnl3akNFTEsyV0M4em13RzYtUnJpcllrXzh2TzcyWGlrbGNCRHJJc1Zsem16Z3RlTUFpYUcxSE5iWjVyZHZfQ3JaWjJNajNyWTJSY1ZxSVN6SjlfS1pmSThEVUdGd1NlM2lveU1OMG9hMmloT3d1VnYzYTBFSjI4QW9IWDJ0YjJ2NFR4TTV1VDR0Z2tOajJZME53LVJkUQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "En décembre 2026, le marché immobilier à Souffelweyersheim progresse de 4,5 % en un an",
-   "source": "SeLoger",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3FuTEg4OE56aUttX1R5eWMwa0E2cUU2SkZ0OUJNWmZoVEctUmg3SlNWWlhaLXNkbGoxSXZ2N1B0VUdOLWNZaWJwa2RwUDRyS2hLdDdMbUJPZHBIcmFKTVA2S1Zzc1FJaTBKcndKNzUtcDNMYl90Yl96RldqVkItZHh6c0FUNDNRd1gxSjN2ZEhTWHV1SndRQm0xLWk3TzN0Q0cyMnlidFQxb0d4Z0pXajZQOWlXYkJxNlU4?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Les difficultés financières et la spéculation influencent les risques des investisseurs",
-   "source": "Portail de l’assurance",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU1ZelpMM3ZrR0xOSnB4dW9makR3bzhIWDBMeU0tdlFrNW5NYWtsNU9RWFRaNDJIUHBMS3k4TEFoeVZwd3FDZXhTeVVrOVFTZ0FhMkZIcGtEWG15ek1ORDlyaV9HNWZOcVdrTWREV2JPSFVnbUJfLTVrZjVqX0hRTXdhMTZZNy1uSTl3blA1S1JXbTJpa2ZIQURNb2FrVmdubFdycjhLYXQwR0dmV1B0cFFSUldfWHVGWWNrZEhieHlNdG8?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "MASTERCARD : Au service d’une économie toujours plus digitale et connectée | Face à l’Expert",
-   "source": "L'Economiste",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdzEwckx2V3kyWWFVU0VKc041ODNHLWFaN0FIUnBVc2dsWVk5Q2FLT184R2JfMGItZnFHLXNlcVVwcHpWYWdOT3ZEM2dTRllEZU1HNnJWcW9BcHhFd3labTllRWZiSXJKU2N2Z0VYM1ZjY05NV0Y5bnpYbGVpeXdKbjBaNG5ybWVhRmlycXM4OU1UTFRmWnpkYWNvSUNUUjVCN0JBTmg5ZTNISFU2WG9NaHRRX00xblNNMy1lRFBn?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Genève envisage un chatbot IA pour démystifier l’assurance-maladie",
-   "source": "ICTjournal",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUZyTlc5aklDLWNscW5vLVdWaU1CM1ZST0NDRzZ5VDhtS0l5Z05pa285OGJCMzNPYkRqTXdNU01iV0FNbUNUOXNBR0dWV29VOEQ5eFJQaDFQanZES01xb0NZNmMzcDgzVzU2cmNNRWdZVVZYRWg3RVZ5VkZ6N0NrdTBLYzRrc3drNUg0UXNhVjRla3dEaVNidW1acFEtVFY5UEdnNDVNSDNiVU0?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "L’assurance vie : the placement to be",
-   "source": "Cercle de l'Epargne",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuVHRCQ1c3RHhvNUN4R1VMSU1ETVNzUU1iLXhRLW1wNXE5b191RFhtU216RGRmdWM5M2NQMGhNUjk2RzBJeEJMUnFIRWpKWGxxSVBSUFZNUDR6YUwyM1dSTWl4Z3RLNFNSaW9sU0ZBeWM?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Liquidités, assurance-vie, immobilier, actions, or, cryptos, Sicav... où investir en 2027 ?",
-   "source": "Investir Les Echos",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc3FtYkVzU0RuQWE1Z29KM1BqYll2Q0t6dG52YjllOExvbGZmQmhDSWdHZGp4UU41ampUMWc2QjNETG1Bcl9naUtJLVNmUTEybUxVX2c0OTVsblpGWGFkeVBzZTI1dWRvLVRIVEpDd3hVYWJvYWprV1pxVlc5MjhLNDNIQ3VpcC1HQ0NQc3FOamJWNEU2REpjTEtKWE5udG1rOEpfYk1NQVNpckxEUFhteS05d3dVc1BPOGo0VXpRYi1vWWMwZTFyNURlR3pucEg1Q3g1ag?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Démarchage téléphonique : un courtier en santé sanctionné par la DGCCRF",
-   "source": "L'Argus de l'assurance",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMVRfaXZrTHhJTUZ2UGtyWFlLX2pmREVrVUc4ZFVsRlpuaEtKc21KU21nWGNKTzB3cHdvUWZXZjFqNEo2UFBBNEVQYTRnU243Y2tuZzl6d1NSQ29Uc1BNRTdDOUlnandfUlJjRnZzdTgtVXBRNGl6TWlkcVYzXzdjRWt0QmtRSkJaUVowcUxSUjBDUXRWcnFCemU5R0ozb1B2STNPeC1vTWVVeXYtdl9JeHUtSWpwSnp0QWw5SmF3SjlKbVBMQWcwVkhJWXY2VkstUlQxd3A3em1US2g1QWtyc3lBQ2JDamFxdm9MLUxqcHpqSi0zaU5XQkJyZ0JGQ2pXcFhTaEpQdHUzTTlfT3NuOU91YjI3QnpmcUlnM3VDOHdEQ3RGSnVKNklmTEhUNUozWlhnMGxCd0Exa2hYR3hwWnBaVncwX2k2UTByUi1BNFlHd1ZpZ3dWamhPeVF1NzItS29FdTlpQVEtZmZOQ09v?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Arrêt maladie : cette formalité est obligatoire pour toucher l’indemnité dès aujourd’hui",
-   "source": "Presse-citron",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3VIRnp2NC1RemlXUHNxOUh5ZkNsLWVTRTBZRVByZlAxMTZVUGVVWWdSX1RCanltc3Y5aktHWEQ4MXhXMlg0UkpoT010d2puS0xBT0hqMmFBQmRWWVZGeEFpQ0wzbnZKeDB3NlVodkI3cDd1c3RXdzROWXM5TldjUnFPaGNMLWp1YnVWUU5sdHc2QWwta1BmWXRENWNFVmpRZVk0UUYtRmxqZ2pfa0haalI0WkRZdw?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Adidas et Puma : JPMorgan revoit à la baisse ses recommandations",
-   "source": "Le Revenu",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalA5OGdTQks4Zms2Ykd2dkdxelZISWhhZWZuN2hrNGxFZWUyM29TbWM1ZTZydW81MFc0ekk4MFQyT094akNjcWpXaUtrcWFaUGpPTjhZSWdJZUM1ZHhqc2cyTlVGMVlXYkh0RXJST2ZFZXBycVl5MHZkVkVoOW93bGRtd3g1Sk5wZkYtc3BrMXZfRGpvUGUtRlFSYk05bGxwc1ZwU21LZW1uTlBjS205eS1IYTB6VGsxN0VjM2M0Z2w4MW4wVFdaaTlnTXFqcTFJcUFPaUxOaUNTNE52bnVMYXdhWVZTQQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Turquie : une crise financière majeure impose une réforme des marchés",
-   "source": "Le Revenu",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdE1va09tSFRDMWVLaUFSaE9qSGxZOTU1LWRJaWxKdlY3SGJlbl9vOThWZllTd1g5YktDYVZ1SDBEV2MzOHdfSl9VMWI4TjVzV0VCNVJOLWo2elpvaUswamhyclA4TElpVG9RSXJMU00zcTRBQmhndUpBWEFvSWxleVpiZU1jcEgxUEViWV9TVWFMaHhXNmtiSzFjZ2thMUJ1d2lTTGI2MGNTV0J4SDFvbmxsQzZ3X2U2bHdKNHNzVW9ldVdCTzAxX3ZHUDUwVm4xUWNBZw?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "« Plus que 3 en stock » : au dernier Black Friday, plus de la moitié des alertes de ce type étaient trompeuses, selon la Commission européenne",
-   "source": "JeChange",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMld5UVlRMXhUeWRjTXJ6VFNZUlhUdkw4bTZ3VHVaaE5GcDMwcUhYVDVSeW5DUEhYOFJOM202TmJWTVFveVUzZWdvbzAwcFdEWVZKYmtQWjAzRWNCaXlGZ0otWm5adnc1bFl1QmdjSXJ6eFIwX21RdXFpWVhXc0w5UUpBOXd1M1Qxd0ZtSUMyc3FhNURQVVFQQTJMMWFHeU1pbkY2cmJLTGNOS0xSVkY3U2NYWmFTWjZYc0tOcXhIT1ZMMm9vWXlR?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Escroquerie à la CGSS : un couple de préparateurs en pharmacie condamnés entre 8 mois et 1 an de prison aménagé",
-   "source": "Linfo.re",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWl9uVnY0eDlqM1J6SU5rbG1OZDBTT0NZMjJuQUV0YnlORlI2R2hqSW1zZjN4Zzk0cGNOQkk3NU9WWFhCXzY2UGFBb29HNWJOaHNqMU82dzFfcGEzWGZlU01ERHRIa3FYN3pFem92czh3WXBwZlhLUWNoMC1iVFVUMzIyRnRvMUlJeFd1Tjd2UGl1MDRjc3lmSEpIbzBrSzRoVWpZcjF6eE1vNjlNcUxjN1RJamc3d3NoU2NWZTZ5OUVERTVqRGlfXzA5MkpSMUdtcVg5Rjk0MA?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Assurance auto : Le Conseil d’État tranche sur le statut du BCF",
-   "source": "News Assurances Pro",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDhTY24yM1R0THZCUDdHaDBoNm9LUlRIckRsYTNiaDRXcWV3S1F0QzAtOS1UMEpQVENhVEU3VkVCV0NuRlRGTWM0TU9XUFY2NlM1cHRoRmVZRk5zcjNxTmZHUzk4d0p5dlBwR0lILU11RXRtNDlhUGRLbUZxQzdkRjJVaXU5Q2N6ajFJdVhlQ0FrMG9aaUxNdkhrOGJTekl5eWVoeDN1RkQ1QQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Produits & usages",
    "title": "Travaux : +2,4 % en un an dans les logements, moins que l'inflation, mais 4,3 % pour la menuiserie et 2,6 % pour la plomberie",
    "source": "JeChange",
@@ -698,75 +866,11 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Assurance vie : un mois d'octobre 2026 historique à 16,8 milliards d'euros",
-   "source": "La Tribune de l'Assurance",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUY0ZUxmTmJNVWNjWVcxY1RWLVZkQ3JFTWFPSDlEZkljS1pXVnp6QnpqNkZaMTBUSHplX2xRM1FOdWpoREJCb01jYkh5Mmk5dEF0UlNmSEVXRFFjQzE0ZVdrQnZycl9LOFN3M3FGRU5yUWVNeWxYZzlBc2V5cUxvTFB5eHJGNWNEbnRDTmduODcwWDhFMkFrMFo3SzR3MUdVUU02Q2piRWIxaVdCWVVNQ0pSVXF5N1ZzVXpMSWhQXzhjZHFSSjNpbWxHcDZQdlRKamstN0pR?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Assurance chômage : en Europe, des réformes ont réduit les dépenses \"au prix d'une précarisation des chômeurs\" (Haut-commissariat au plan)",
-   "source": "AEF info",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6NHM2aFA4d2ZTc05KM0VLZm1DSThORU9nZ2dfZDQyZjJvd3IyTkc2Y19iQV9ZbmNQc2p6MmJTQi1LejZ6dGt1WVoyd3d0UQ?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Informatique, banque, assurance, communication... Quand l'IA pousse les salariés à changer de métier",
-   "source": "MoneyVox",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSk5TY2l5OFdKSFNSR0xxWGk0SlVzX3R5U0xyUE9uMVMwUGRDZDcybGhlU2t6ZXFITGRNaWw1c21lOE1OQnFHSWI1bkxlaVkzak51MWFjaWZzbHNZZXJVWWhHd0pVOUNaOF9ZeDkwaFlZVzBuSzh5djlWRFFlN01EdHRXbG4tVF93V29GVVRSaE5GalkyMmFuQ0lXT1M3Rm9NNHBMZ3BweTJjRzBCd0FNT0VybmM1VWdTZTJUU0pUSjJwOXhvUkRXU055RDhFREY5V21GODRweXJzN0NkOW1Mdw?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "Bourse : Thales, SAP, Exosens et Accor parmi les valeurs à suivre",
-   "source": "Le Revenu",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmttY1c2a1ZEQ3BxTlJhaldobGNqaVFMYUNQQmZjdGdTb2x4TlJxRXo4OWVRT3NSUnl4Z19kajNQeDdaU3BvQ202UlFCZ2p1YTA0SHZaVGxNMTV4NmtEWl9yNWpScGo1czZKXzJTTlZZNXNTcmJfZzlWcWhZOG9md2dYb2dNMmlfeHNpTk9HSEpUOW83SUIwZV9YVTV5UkxlZ2tPWHNvMUczcnA3Uk15dk5UZVNHRmxPUS1FdkZMNmN3aW5wc2VUMHhNc2RPaGxlcGJN?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "France : l'inflation repasserait sous les 3% en novembre",
-   "source": "Bourse Direct",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNjNOZWh3aG1EQ0RkMTNiQzlseG9VdEw3UlQ5RjVtTE9fRUVkdDZpaVB5dFhzY1RFLUJOTjJ0LUZfdXdQYnh1QXhqRTh1TGEtVmNLZlhLOGVUYVRHZnp5VVRiZGZTdGJWbFdyX0J5SjZHRWdjeEgxbU41aXFSa3F1bEE1ekJHZTlLTjc3WEZsLWFUVnlLV19NM1FJa0E2SUhVbWgtakVOWVBvT3hMQmZfQVFwcHBlMWkwUFlrV2FfTS1HbU1Ed3pNTHRJbXI0R09BYncxRF9NREEtRWRTWlo0RGQ3eVJTYWtKUC0yOXphYlFGdjBuRHZ6dXlLUlR2UlcxdHVnSlRrdEQwMVBFT2tPMEwyTmJiV2VYcm1aZnRR?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Alberta : suspension réduite de moitié en appel malgré une fraude délibérée",
-   "source": "Portail de l’assurance",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObllaM2RFSGd3SC1sVC01M0poOHJNdFhwQ1NYckhfUjRZbU5rZUZsd2tkUDFDT3ZYWGltemY4U0RFeTRMTXpzVm5WNC1pbmZTTG1ob3FkREdKa1JCeXJJeF9KZndsWEJxU0tRN05KZGlkSHc5LWM1UVR3Q2w3QzhtaklaNTRrNWlmcnFReVFuXzdiWTlJVTNTVEE1bjVYVzNNTWZ5cjRfemZjZjZNY19vNg?oc=5",
-   "prio": "À lire"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "NordVPN Basique, Premium ou Ultime Max : quel abonnement choisir en 2026 ?",
-   "source": "La Tribune",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSk8yRXFTTmxqTndJaDFMeUNsdDk4dDlMUmZ5dnVzMEYxY3JiZkFBa3huMXdkRU5EVUJSdzNlU2Vsc2U3T0pFX0pOeUc1YThHZEJjRXlJMW1yVEJJWFhDUlYycjdHYjZIQnF3VXNOWW5vUm5TMFFNbXhNTEhsNnBoMTRCZlBnTzJGQ1ZDcU1QRHZEaGt6OGpXX3p2ajB0Z3dZQUxOVF9wNWxIOE8yU2hSZTE0Wi14X2E4Z3lqcHZ5ZlhqX3dOOU9KVHV5NUMwZFRQMFE?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Concurrence",
-   "title": "Sécurité sociale : le Cloud Act, Elon Musk et le FBI au coeur des plaidoiries contre l’attribution du marché de la couverture santé des agents à l’assureur Alan",
-   "source": "L'Argus de l'assurance",
+   "title": "AXA Cours Action CS, Cotation Bourse Euronext Paris",
+   "source": "Boursorama",
    "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQQjNDMlZyU0d5SnpXQ09tTnNudkNIUkJ6dHhYZEJkQTh0VHVLa1dCYmdWRGVtYi1TZkw5WEJpZGdieUtySlNwdk1tUW1MX0NMUkxBeWZMa184U0xNaURZbFhVSGdCYTJYRGJHWU9JYWtyY2VRVXFkRDdReEVhRk9PSEZNSTB3STRkc3JIT3l1UVdjaVE3N2lwUVVlUS1maVE0dnU0NzJJMHBsa3I3WFJWbjFQZWtEWVM1OEpNM1oxRW9oZzJuV2p5WF9wODdlTjNKNFREMHhQbUtUMkl4TVNXbEUyNEZFR1p5QjRSbjBCdmRZSUZUUXdMTHN5MHFMTDk1YndsQklQaS02QXZxZEVkYjdFVGRYSl9GWDdneDI4RGJVTm5ZbFRrQktOaVVJOFBiWlkwMkVCQ2VzVXJwWUN6V1JIWVhMeWQ4T0JmbnNaamM4TkhXYUpWQlRyYnBQelplcFE?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "Assurances habitation, santé, auto : préparez-vous à des augmentations à tout-va !",
-   "source": "Le Parisien",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOHE2VUVxUnY4RUdrWE50Vzkwck1SNWRCZlgtN0lrYm5QcUxlUEl3M0R3SVh6ZF9VRHhhZm1oVUd6d2gzQjhRSmhhc21HNHZoVWxnQ1dLTWQ3Zzk3cldsaG1ZYjFwNUdPSDJFM0N0dFVWNm5sRy0zQmltUUhUZDVHY25jb2dYQy1kUThxYTdOU3hBbGxoZ2Nnakw1d2xpekx3Wmw1LTdzZFMtaFhqUG1PXzZscnhQMDZWRlNVemZlamEyY05aWENMQlRZVURhVW16OVVyOVFaMkQ1eHZrMjI1WjlDOXd2LVZuZzJwTnhfLW5HWEZrZUxtLVNB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVUUNTZmlObk9FNUVUaTRiQWpReWduWEpNei1jbVpwUkw2eHVIUjhGX0pLSTRsVExXRDg0cnAwSjR0eERodWJSRjI2SXdWUmhn?oc=5",
    "prio": "À suivre"
   },
   {
@@ -778,76 +882,12 @@
    "prio": "À lire"
   },
   {
-   "axe": "Marché & économie",
-   "title": "Strasbourg, marché de Noël le plus photographié d’Europe",
-   "source": "MisterTravel",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEhqS0oxOExRNEFVYnYxX0dJMmpDdHpnSzk5S0k1cXl5blRzbDNBWmxiajEzaGJkNzBVSjB1ZnZQb3FCR1l1em4yU3BtZGg5ZEEtR1M0MGE2dGpSUEpMNXVJS1Z0bGZpWndKTUxydndoZnd4S19NNHV3Y2lpSHZSWm1iRlFZYV9hdkFBaDJsdFBhTUZleTdF?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Concurrence",
    "title": "Cesson-Sévigné. Une agence de la mutuelle d’assurance MAIF a ouvert",
    "source": "maville.com",
    "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNkxpRV9QUy14ZnZ6djBKMWZES09ITWxLWjlJVFhRN19GZkhkVm1FNWFNaDNscWROcDRxLVo0bXFEUnJzM21Eak9JNkE3MDU0LVhXMWF0bmpTdjU1YVIwcHpDLVR5QVB4bDU0NnJscG1pckhRNllielZJMnpzRTEwYnJqZ3VUUWJqVTM2ZEdpbHlPck80WnRmMkdZYVZfMEV5anlYUF80eWw4YzRiMVlEajlsb0Q1MTdxVW1ZcDBFMTdNbTQyb2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR1FjMXpvT1hsTWZfNFBaNHdwWmxOdmRhZ3JsTUdpb1l6dGdXazN1alpNbU9xVkZHUk8xak12XzZILXdUWFdyUUVhQ1p1aFJGN0xGc2lIaXI5R2Z0cGdjM1BQYXZsU084SU1KLVdlcFpmalNzTDM0R0RlZnpnMmp2T015akdkV2lJbXFqZ3lIbUNyTGN5bi13ckZTbkdBcXN5YlJ0NTJwSGZJc3dScEt3RUZTR3J5RGFqTlFJeUF3ZEs1Q3paLTFn?oc=5",
    "prio": "À suivre"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "Joana Vinçon Leite prend la direction de Maif Impact",
-   "source": "L'Agefi",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG55Nzk2bGo5eFROV0RDS1FpUG41UVhSbWYwUnExMl9xVjltWEVob0F2bUJGRlhHd2t1UmhKZW53dVc3aDRURXQ2UkJYa09PLUtPNkJkYS1XVXEtU3ZsVDRqZ0x3c3ZfNlo3N05EVnF6cVRQOTF4Z0E1WGxFSHUzRnhNbWNjbndFZ084WnFrVzdmU19IX05MclZWb3JaelJFYlJFYXR4THBoM093REdiZF9kN1Y?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Digital & IA",
-   "title": "Genève veut utiliser l'IA pour simplifier l'assurance-maladie",
-   "source": "Watson",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3ZpV04yZ0JmMVJzMFl1b1B3eFhQcFhuNm9ZWkxWTFU2azRKaWRyTUdFb3dnQVR3VjFORl90ek5zR25LRjgxR0swQkhVZDVOX0dPd2dYU1NSY0ZMSHB0Z0FtUHA4VWd2VF9KNk9YZ3ZuSHhBbGlzc19qYzdZRW5yUnMwUDNBOVdWeFh4bkgzemgzdWE1RTBta2F5a21FaVpEYVA5eHdvXzZmMThYQUF6Y2ZWYnNXQQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Marché & économie",
-   "title": "WTW nomme Jean-Pascal Mouchette au poste de directeur Aviation pour la France",
-   "source": "AeroMorning.com",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNElpZ2RzV1Q5VGNFcGJ5Y2QxRU1sd1JWRGQ0QzdNSy1sT2lrbmYtRC02NVQteE0wOWxzSjVnVWNVRHBrU3I1WDdFaU9leHRaeXhxQndrenNmbVFVR2doX19vSHNQNHhRVE41TVFCVnpETHp3UUlpdDBpN2N2dm5fZmxFQWh2ODhBb1Q4NVVfazNCRVFZZGNjMEtkdlVjeklVMFBmLQ?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Concurrence",
-   "title": "Nouvelle directrice pour le fonds MAIF Impact",
-   "source": "rsedatanews",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTYyYWlnbXlTUE8wVGRPNUJ1U1BlaDlVamJCX0lQYzdpRmFqcVdzbG01S3dlcHpaUkVFRkk2SXdhZWotbEhTYTh5V3ExamNtbnRuVWwwLTMxX1NZNHRUMV83dnp1Y1ZrOFVHYU12VWhHclpxd3VhYWxxWWY4STRvWVd6VGV6bUh1WDJpN0RwWG9IckxiYlFPUU5HVkRUS1hhSF9SN3ZndUxyMXBGNWNYdXNXc1E0NEk?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Produits & usages",
-   "title": "\"Le loup est déjà là\" : la France assume d'accueillir une usine BYD mais députés et syndicats demandent des garanties",
-   "source": "Caradisiac",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcm1jXzlySkVmSEZYazFuVm11REVHa1J1U2hlX3hvM29KanROZGxYeGpYS0s3bV91UC0wQThJWk9LemIwaHB1Y1k4WDZQc0Z5dndCaHR0OHhBSjZNSW0tTmxhS1QyOHJkRGw2cF9VYWE2cVJOUHBqcE50TW9qWWFfS0pVSnJRMy1uOTJEUFFmWUtkbURFN1pCTnp2U29JN2U2YWd5My1Wamhwa0l2bVVxeU1kU2E5NmkzUGowM0poU1hOcmZjQlhGLV8yZlV1ZW1DZUFmdXlKbXBaU05TZWlQbXRsSG56Zw?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Indice de référence des loyers (IRL) : valeur, historique",
-   "source": "Batirama",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrMnRhc0dkWUR2OHE2TUNVeDhTQ1RPbjgwQk55dEVJclNDUlI5cmpIVkh6OFVuRTQ5VE1ha0NFTHRXWURoanNQelM4ZGRFUGphNkRtaERvRXFkdFh3bUFwd1RXdDRwdENGWmtEX213eFJyeDNNaHc?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Le Conseil d'État rejette un recours syndical contre le décret transférant le contrôle médical aux Cpam",
-   "source": "AEF info",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY2JuZDFPUTdTaXRtdUZPd2pOUWtEcklTZEVoSW1RZkp0TC1HMlA4ZGlEY1NSTVIyQzk4Qy1vODAxcW1OREhfTUw5LVBQbFZUSUdjRUdGRUpfZ2NtVTRSY1FfR280bzZubEFSNkNVY3dWRnhoMV90UEJIc3N0SC1FTllVTTN2a2M1MTR1T2UxY0lwWjdKTTI5R1VlOUtucGhBQzZ5X0hRb3RNV1c5ZzZNNEVMUWo2Z1J0RUJiRldGOEVtRF9SVzE1LTRWcHhNN1BtWnRvM3JQYw?oc=5",
-   "prio": "À lire"
   },
   {
    "axe": "Concurrence",
@@ -874,27 +914,11 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "L'assurance vie a connu un des meilleurs mois d'octobre de son histoire",
-   "source": "Boursorama",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV3Z6cE41UG5ROEpTSDl0dlBodFBrcnd2TWJNUW9uODNQQ3c3a1lqU2xUTzJKZE5NYXlaVElnWk93OE9nWHQtSzhvLURtcFROQ0tST21Ga3lFUkNJeWdOSWNJOWFrWGtKbld2OHZleHJnZk41a2tDRWFUNkhoZjNhZExjZk1qZmptRzFTekhNRDdSSmdWd1NNZDl0LTYxb2lHLXo0dkl4RkJMYmJrWmVNM1NkMGNrZDBBbUlBV2huYk5FZ3VnVjZWN3pMZlQ1Q2ZfZ1pBTEtYRXBUOThhd0oyS1hiZzZtN2FxWFVQUDNJV3hmbXVfWXk0LVhjMNIB-wFBVV95cUxQV3Z6cE41UG5ROEpTSDl0dlBodFBrcnd2TWJNUW9uODNQQ3c3a1lqU2xUTzJKZE5NYXlaVElnWk93OE9nWHQtSzhvLURtcFROQ0tST21Ga3lFUkNJeWdOSWNJOWFrWGtKbld2OHZleHJnZk41a2tDRWFUNkhoZjNhZExjZk1qZmptRzFTekhNRDdSSmdWd1NNZDl0LTYxb2lHLXo0dkl4RkJMYmJrWmVNM1NkMGNrZDBBbUlBV2huYk5FZ3VnVjZWN3pMZlQ1Q2ZfZ1pBTEtYRXBUOThhd0oyS1hiZzZtN2FxWFVQUDNJV3hmbXVfWXk0LVhjMA?oc=5",
-   "prio": "À suivre"
-  },
-  {
    "axe": "Concurrence",
    "title": "Défaillances d'entreprises : les Outre-mer sont surreprésentés selon une étude d'Allianz Trade",
    "source": "RCI",
    "date": "2026-11-26",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVjJUTXpzajZRRExOQi1jZWJ4cFlQTHlJY205QzFGdmZTaVNBbmRtbXdNQm1hUDRhbmRNQ1Y4Uk1GbUg1cUQ0aUxYOTlpN0V6aXQ3bm9zNHZMMUlIQ3F0Vnd3VHM3RXBxbmZvUmNTYlE3NE5JbHFEeHU3WkVzc1gxMjRzZlJ5RVVYQ1RWbkxCN0Vtc25uMGVwUFZZSGN2WXBqMzFhZEdQRGdOeFZSMjQ0Z0U5eGFnODBHay12dHNQUTA?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Avec 16,8 milliards d’euros en octobre 2026, les cotisations d’assurance vie enregistrent leur deuxième plus haut niveau jamais atteint pour un mois d'octobre",
-   "source": "France Assureurs",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS0RNM3JnLTFDUkQtTlJrWTEtQS1qSGJ4d25Sc05HaWFOM1FnelUtZ3U2aE53aTVNSkdSbWl4eUl6QlpfTWhST3ZpSFh0dlc3VmYzaFRoOUpaLTAtZlpxWVotZGt0ajU5MUljaEp4aDB3M2VlYWo4RW4xdWp1SXVHTDJfVElHWlZwTE1TRVV1MlZhTHFjTzhfTEZFTGxNa0loMndjZHNPU1VmR3R6YXE2OHM4OUEwRVJwWGVFV3MyLU96dw?oc=5",
    "prio": "À suivre"
   },
   {
@@ -907,10 +931,10 @@
   },
   {
    "axe": "Concurrence",
-   "title": "MAIF Impact confie sa direction à Joana Vinçon Leite, venue de Bpifrance",
-   "source": "100 transitions",
+   "title": "Axa, en croissance rentable dans l'assurance-santé",
+   "source": "Les Echos",
    "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY2U2ZjZWaEI1cDJKQnR0MEgzQmxrc2QxLV9tMlB6VE55emQ1bkNPak41VHJVeHB3N2VQb0l5a2Q4U0UtcDVrWThnSGxhcmlsM21LeGxHU09NT0ZmWm5INFd6M25pcThnOFJUMTJkMXhUVjE4THRWVTVqZ0NBdkthQWN5ZEdfQzk0RUJ4dU5hT2tfdFFVNEFWbWJ2UUVfZ05DOG1xbXluZ0ZXa1BHV0lOOUpSZ2V0dkhpdTVUTzZySThoNm8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2ZGa1o3WVpnSTh0WElnU3JXcDRsUW1VdEM1Y1UyQzRIa2l6bTVSX09EM09Fdy1MS012UHR6eUxQX1cyTHZhQVZ5X3dyYWVVSWR3eEQzQV9aNjZkZlRrSjRtUGlQLXlaSTZlMXNNVVc1TTVidmNzdmdfUGI3R2tWSmMwV2d2MDlUbWtBVkVlVEM2RVhwZ2hMQmZObEd1R1k4S0hSQlZYeTJza3JnNEFoRjlLUVNJMlVoaEZUT3p3?oc=5",
    "prio": "À suivre"
   },
   {
@@ -923,10 +947,10 @@
   },
   {
    "axe": "Concurrence",
-   "title": "☂️ Assurance-vie",
-   "source": "FranceTransactions.com",
+   "title": "Meilleure Assurance Habitation 2026 : Classement et Avis",
+   "source": "Meilleurtaux",
    "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xeWszN3FfZFNDY0xyWmYzazVHX0VDMDJCLUlMdmVjbUtleFI1WGc2akxRNE56UGtpNDFxWUUwSmNOTTFrQkNVVTNJeW4wQXdabFgyWVdzbDFjck1nSGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmg3MV9UVmtOcF9vM1dFMXJSTXNfcWJjTlp5RGtYUHNxMHp4QnBaVE5lY2szbHZ0VDJJX2h1YndFZy1wUVhFa1A0THozb3pxR01mTzZWYzhRRWFaQzhCa2ZvbDVyb05aQmRXVEVGbVg3QzdwVENOTTVtdDJEelhDT1pmZEVrMExCWWJEb2NRUWVMQm1PdG85WFJkc081T3lvSV9GZzZ6alI?oc=5",
    "prio": "À suivre"
   },
   {
@@ -938,67 +962,43 @@
    "prio": "À suivre"
   },
   {
-   "axe": "Concurrence",
-   "title": "PER Groupama et PER Gan : fiable ou pas en cas de faillite ? Groupama Nouvelle Vie, Gan Nouvelle Vie, Groupama Gan Vie, frais de 4,5 %, transfert à 1 %, déblocage anticipé, décès et recours (2026)",
-   "source": "Reda KOHEN",
+   "axe": "Produits & usages",
+   "title": "Assurance Renault Trafic - Tarifs 2026 dès 27 € / mois",
+   "source": "Hyperassur",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZnhtYWstVld1T1NmSk9GYmN1U1JQckhMVjMzN2RkVENpMEFRS3U2SkdnOUxMT1V6RklnUWdaSzcxWnhaT2J0dURtUGd6cldiZENyUm9zMWtlN0xKeEZLRFVmZGdBUW1lOTdydzQ4alp3VEtYMHdjckxBV1NGTy1wU3VoX1hPYTdEOUtMdnZOUDJFWHZRazFnT2FmTUY1UEdhTjJkZi1LelB4LXBtNzlicTZkUTYwR0RpVVlwR0wzcndxMzFteTJtRkdXVW9MVDc2aF8tMWxhNmlrR1pZelNRREh5Y1hVcVJIdjhZVHFtNktPOHBEcjcyWXFPS2FIRG5jQUVXeDNxYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Kc1dua2FuTl9pMWcxbHZiMGNFUHBqa18xMUhqLUVYclN1UUFMMlpGSHJ4VUJuaGVHNEg5U0dhc0RhSWdlbC1hT1BZS2dSTjV5TWZCRHBldVdtdC1QWTJ4SEpUdTNyUTVmVE1OV3NRRlhwSzA?oc=5",
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Une procédure très rare en France: la banque Delubac a été placée sous le contrôle du gendarme du secteur bancaire",
-   "source": "BFM",
+   "axe": "Produits & usages",
+   "title": "Inondations en Provence : ce que votre assurance habitation couvre vraiment après une catastrophe naturelle",
+   "source": "La Provence",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYnlIblNuSmxsay02UDVJc3NLSEgwUXBHa1E5R0E5eHM4UmRfX3lCZWZPRlJia3Y4YUwwZm5oaFVUZHBURkZSY1pZSkk0UjRKcldPVENmOVF5dFZQX2M1VmxOMGhmc0RKd05udnhVd2JYRnlHdlRiZDNnRENCNmFHeTNkN2paTUZLV3NlM1FMYksyb1EtZXBGSmVPc1JHZUZNMHkxZjd4LVUxQml0VVBqZ3JKWDFBWVh6SmpYbmFTVVZ1SmpwTDJiTWtzMTVOM19EeTYwWFdDQklNNlAzcWg5TEExTVMzVU1mdGxuaTl4by1nRkRwVFBUS25KTHBxYk03NjlSYlF5aHR0WnZELVRpRkhlb3Znb1BVMlNqTmRVNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdG8wVG53R29YOGdrY2VoeGJ1R1dpeFRBeTcxTjI1UVVQb0pjODlldVk4NWtZMGtjeUViWEFjSEZOdV9qdXBZTXJCalFPS2pmRXAtVlUyRkR6MVNHRkhSaklmZEtkamVuVl9hSGZjM3J2WjJzOF9HTEJaV055Y1BweklsbjlnTm9HVDN5eV9WbWhWLU5BczhQT0xVejJBSWxqbXJVam5GVGZVR3VVd0tfbHF2RndCelBCVHh6UFRqWm1ocVEybzlpQWlTYzlhcHczQjNObERjUVlmekdra1g4azVfcldxWk9BM0NFQjBMZko1MmJLZVV0UklR?oc=5",
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Accident du travail et perte de gains futurs : l’absence de démarches de reconversion ne peut pénaliser la victime",
-   "source": "L'Argus de l'assurance",
+   "axe": "Produits & usages",
+   "title": "Bourso Prévoyance en fait toujours plus pour vous et vos proches",
+   "source": "Boursorama",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPMUs1T1ZxY0tUenVtd2JNeFVkOGtUZWZKRGFzZWR4VWdIcU40WW1WX0ZKb1FhcDd1cllCWTBtcms2MXRSb1hXWUd4UE5leUdaU0ZBLVNvZC1sTWlYYW1JX0dPTjNiNmI3YmlnRXJQYk40bWttSjRDcUN0c0NaQndJVDJtSjFuT0RxR0VtMWdYSGhaUjhpUWFDSS0wOUgtODVHcnA0bWJuazlqNHlHTUlQbC1PQjB3eDd5cHN2ejBXV0lNT2hhTnBVSGJkLW41Wll4c1kzQUpaOURjUTdmOFlSemdTa3FtYUNoWFFGOGZyRnJhLXI2UTJNaFFRV19VU3d1dmN4elFvTktkaUtPZlEwYldpRWlJaUE0dE94eGNqaHNfRVdaMjl0NkdqVTRkTXF2UzByRlFxMnRFNlJheXhFMlpJdGljMndXTDVlUlMxbkd4YmExMlBJMExqcE80N3lW?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaTFGUVgyWHFOUDRyUWZTTlgwYnRDNU5HVTFUUjMwN3VjRDhRbU1HLXgtZjhfemVGRkZ0VmVpdzFTZ0FfcDFpM0Y1MXZ5MmtyRWt5MnoxYzRxZGhtaUJ6RzBaaVNSdkV5TWNHbV9PczUzRjEyZFgySk51bzRmNkZDWlpZRVhXeWcxQlJXOXdCNGYzSXVGZVFudkxOenJJaW1BakZXRlBYeElOUG8yd1hVcnNDWVoxUEdib2VkX05MSzBFbFlDeHhOM3FNd3RIam81bHA5YWt1VkJPdVFiT0YzRm1YN2FhN3U1?oc=5",
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Assurance-vie luxembourgeoise : un placement loin d'être adapté à tous",
-   "source": "Investir Les Echos",
+   "axe": "Produits & usages",
+   "title": "Alpes-Maritimes et Var en vigilance orange : en 2015, 9 des 20 morts s'étaient noyés dans un parking souterrain",
+   "source": "JeChange",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnU5ZEJiTlNTM2lhLUZaV2RqcjBCRHN4TUFXdDUxWVdidnZkcHdjLWtPRmZzVF91NUVneDZJeGF1S1Y5UG1GalRqVlFjN2ctZmtGeFFvZ2NVeUoxaVlmNE56QnNTRW4zZUpBb3p1blcteHlFU2stLW1ieGlabm15R3ZpbkU3WG5lb1Y3a0c3ZnAzVnQtc3FSeVZLSWpCMnRBU250c1hxNVh2R0VsM2VUSThCUEl3Skd3MjNSYWs3OGdMVkVxY21SRw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnQxNGdyVDZaSGg0c3JKYVp5bGxKR1NydVFpYUVxc3NrUnlaVHpiaVRuSjRCR2dHTGxja1pxSnFPQzBEeHpLWmFJU0JQQUJCSXdWdlA0TUIyTzVxUUNYNXpTakhwVzlCcjUtWDZwRkU1UWNTS2JQc3RDdUxOTEp3MWRYakRsVWJfSzVkWW1NQkRhSlE5bzB3dFMxMkYtU3AyMGtQVU1wZVlndGtTUnA4THRxZkpmNDJEWGRR?oc=5",
    "prio": "À suivre"
   },
   {
-   "axe": "Réglementation",
-   "title": "Mutuelles : La MPJ, spécialisée dans la couverture des avocats et huissiers de justice, quitte AG2R La Mondiale",
-   "source": "L'Argus de l'assurance",
+   "axe": "Produits & usages",
+   "title": "Assurance auto : les jeunes surestiment leur couverture",
+   "source": "LeLynx.fr",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQa2ZQZ2R1eTF4R0lYXzdRaUZYN3B3bVc4QlV5Y3E4bVBUUFhfVDROMjJQSXMwc3RFVzg5X1EwcDFYZm9WQTRYOXZLLThVcGFsMjRGbFdMM1VQc2VVaHpiUDl3QTNzMmYyUUdoMEdmZnRwbjc1MFlHaUxXZ05iZ1d5R3h4TUlwZ25mLVZQREVZUUozOWwyaUFLdXB2a3B3RlFuWmhhbVhXRHUxVFctNTl6X3dzRlhZbU1ObUZLQmpYWHhiQ0F6cDdfR0E3TUFYb0pJRFdRUGZ2NGhFX1R4MFZXME1sYXpCNjFKZnhRbmxhRWFJa2hiVFd5emRnZjQ4TWdzZHFxUzV3SzQ3bTFvS3lJOUJVbHFJV29SSHRpdGhPZXAzdw?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "James Huet (Comité des Assureurs Réunion-Mayotte) : « La maîtrise du risque passe par une meilleure qualité du bâti »",
-   "source": "L'Argus de l'assurance",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPekJ5UVc5TFV3MkJuNWNrLXo1Q1BUWHBCUWVlQ3RuZDJ6VDJoNUpyN3ZwcXRCWlNiRHVXTEQ1WmI1QXktM1B4SE1ZU0dIb2N5N0dMZnU3c1lVakFyeHk0RzFoRm11VFV6WV9jZzJWWjNtV0FSVnBQV0ZlR0NGSVM0UlFvQmZFY1pQUW9HWjU3VXJTd0pNdDE2N2tPUWhZcFpnZXVqMjBHTDBhdGNEOURqZlhicWJIQW81Rk4zbXh6QUROclA1MWczVm50dzFXekxIeVFBY0dDcm9rR1lZakg5WEo1OUwwbDk2ZEpMUkRKUGxNLVlaN0FFaFZDNE1aMnZpamEya2NmZWFlUjFrOWdoZ2cyazhVa2Y1VUhWMWVaeE9uVlJydGdFZllPeWhPaTlJSmIwREk4MDF1OGYy?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "La prévention pour les collectivités territoriales : une collection de fiches à découvrir",
-   "source": "France Assureurs",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEhjZ3JjLWpGREdSV2dKWFpueDF5clZKY3lNZG13RVpJS0RoQVhQTkFIdi1pTU1DVTdlM0tmYmk0ejZsd2V0S3FLNUNYUEVOTndOV1lDMzF5aXJST1RDWUtLRXoxaGh1THJaSEhQSi1NdVJpb01wOUV1M18yZTRodV82ZU93TVBhU0J5a0RlNTN3U0tzbmI0VTRXc3pobkV5?oc=5",
-   "prio": "À suivre"
-  },
-  {
-   "axe": "Réglementation",
-   "title": "Crise de l’assurance en outre-mer : les analyses et les demandes de la présidente de France Assureurs face aux députés",
-   "source": "L'Argus de l'assurance",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNb3JWVGgzYkdKLUx2bVFwWTZvU2U5a1BBRUEzSkhhdWZQNDB2aEVMd0NUdzZSdURvb05JckR4THkyZ2lVeWdtemRjam1ZNVZSdjE5dWhqZnh4cmtaRHFTeWliUHdzOC1BRXEwb0pyMWczVlZ2UnI5MWJRMmdaaEZRbm4wUEhDYkViMjdBSWJXRWVhTTRRa3RCdzNseG9laEtpU3B2Sy13LUtmeVVkZjFydUlxdHBOOUE0WmNNYUFkNnhWbTZoV1AwNVdERlptd1V1cVdwdC11X0F5OFZtaGhsVE5BemtuSldpU2JCdkFmZE4zMU9EOTRhZmp0ZWJXaFp3WW02cThkV1ZLWTVSRU5wTjNaQWRXYW9Hc05iNDRyNVlBYmZmQ3N3UHRtRFp2QXFLYW0tcWUwVVpiNTc4RjVsdUZLV18?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GMS1lRjF1Ylc1TkJJaGJkN0xRclhrMGxXaXF3TllMY1F1OUVYNFd1MnN5Mm9tWDdZaWZHZHNXNlhkbmJhaERuMVpQQTg0blQtdlZYLWdQV1FhNnlkN0laQ1ZHa3lpM01aR2VQWW02NWZ4ZEE0aUFSdWZoNE12dw?oc=5",
    "prio": "À suivre"
   }
  ]
